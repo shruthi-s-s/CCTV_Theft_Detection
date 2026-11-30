@@ -1,0 +1,33 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Datasets
+dataset/
+training_data/
+
+# CCTV videos
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Generated results
+results/
+
+# Model weights
+*.pt
+*.onnx
+
+# Temporary files
+*_backup.py
+*.tmp
+
+# Environment secrets
+.env
