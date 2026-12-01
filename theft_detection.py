@@ -2,6 +2,8 @@
 import os
 import json
 import time
+import hashlib
+
 from pathlib import Path
 from fractions import Fraction
 from collections import deque
@@ -29,6 +31,8 @@ OUTPUT = RESULTS / "theft_output.mp4"
 POSE_MODEL = MODELS / "yolo11n-pose.onnx"
 FEATURE_MODEL = MODELS / "mobilenet_features.onnx"
 ACTION_MODEL = MODELS / "action_classifier.onnx"
+
+SETTINGS = MODELS / "action_settings.json"
 
 FEATURE_SIZE = 627
 SEQUENCE_LENGTH = 16
@@ -62,25 +66,152 @@ LEG_COLOR = "#FF9C32"
 
 SKELETON_GROUPS = [
     (
-        [(0, 1), (0, 2), (1, 3),
-         (2, 4), (3, 5), (4, 6)],
+        [
+            (0, 1), (0, 2), (1, 3),
+            (2, 4), (3, 5), (4, 6)
+        ],
         FACE_COLOR
     ),
     (
-        [(5, 6), (5, 7), (7, 9),
-         (6, 8), (8, 10)],
+        [
+            (5, 6), (5, 7), (7, 9),
+            (6, 8), (8, 10)
+        ],
         ARM_COLOR
     ),
     (
-        [(5, 11), (6, 12), (11, 12)],
+        [
+            (5, 11), (6, 12), (11, 12)
+        ],
         TORSO_COLOR
     ),
     (
-        [(11, 13), (13, 15),
-         (12, 14), (14, 16)],
+        [
+            (11, 13), (13, 15),
+            (12, 14), (14, 16)
+        ],
         LEG_COLOR
     )
 ]
+
+
+# ==================================================
+# CALIBRATED SETTINGS
+# ==================================================
+
+def file_hash(path):
+
+    digest = hashlib.sha256()
+
+    with Path(path).open("rb") as file:
+
+        for chunk in iter(
+            lambda: file.read(1024 * 1024),
+            b""
+        ):
+            digest.update(chunk)
+
+    return digest.hexdigest()
+
+
+def load_calibrated_settings():
+
+    global ALERT_THRESHOLD
+    global NORMAL_THRESHOLD
+    global CONFIRM_FRAMES
+    global CLEAR_FRAMES
+
+    if not SETTINGS.exists():
+
+        print(
+            "Calibration settings not found. "
+            "Using default thresholds."
+        )
+
+        return False
+
+    try:
+
+        settings = json.loads(
+            SETTINGS.read_text(encoding="utf-8")
+        )
+
+        paths = {
+            "pose": POSE_MODEL,
+            "features": FEATURE_MODEL,
+            "classifier": ACTION_MODEL
+        }
+
+        expected_hashes = settings.get(
+            "model_hashes", {}
+        )
+
+        for name, path in paths.items():
+
+            if not path.exists():
+                return False
+
+            if file_hash(path) != expected_hashes.get(name):
+
+                print(
+                    "Calibration outdated. "
+                    "Using default thresholds."
+                )
+
+                return False
+
+        alert = float(
+            settings["alert_threshold"]
+        )
+
+        normal = float(
+            settings["normal_threshold"]
+        )
+
+        confirm = int(
+            settings["confirm_frames"]
+        )
+
+        clear = int(
+            settings["clear_frames"]
+        )
+
+        if not 0 <= normal < alert <= 1:
+
+            raise ValueError(
+                "Invalid calibrated thresholds."
+            )
+
+        if confirm < 1 or clear < 1:
+
+            raise ValueError(
+                "Invalid confirmation settings."
+            )
+
+        ALERT_THRESHOLD = alert
+        NORMAL_THRESHOLD = normal
+        CONFIRM_FRAMES = confirm
+        CLEAR_FRAMES = clear
+
+        print("Calibrated settings loaded.")
+        print("Alert threshold:", ALERT_THRESHOLD)
+        print("Normal threshold:", NORMAL_THRESHOLD)
+        print("Confirmation frames:", CONFIRM_FRAMES)
+        print("Clear frames:", CLEAR_FRAMES)
+
+        return True
+
+    except (
+        OSError,
+        ValueError,
+        KeyError,
+        TypeError
+    ) as error:
+
+        print("Calibration error:", error)
+        print("Using default thresholds.")
+
+        return False
 
 
 # ==================================================
@@ -89,7 +220,10 @@ SKELETON_GROUPS = [
 
 def create_session(path, threads=2):
 
-    if not Path(path).exists():
+    path = Path(path)
+
+    if not path.exists():
+
         raise FileNotFoundError(path)
 
     options = ort.SessionOptions()
@@ -116,6 +250,7 @@ def iou(a, b):
 
     x1 = max(a[0], b[0])
     y1 = max(a[1], b[1])
+
     x2 = min(a[2], b[2])
     y2 = min(a[3], b[3])
 
@@ -165,10 +300,17 @@ class ObjectDetector:
             min(4, os.cpu_count() or 2)
         )
 
-        self.input = self.session.get_inputs()[0]
+        self.input = (
+            self.session.get_inputs()[0]
+        )
 
-        self.height = int(self.input.shape[2])
-        self.width = int(self.input.shape[3])
+        self.height = int(
+            self.input.shape[2]
+        )
+
+        self.width = int(
+            self.input.shape[3]
+        )
 
         self.confidence = confidence
 
@@ -183,8 +325,8 @@ class ObjectDetector:
             self.height / h
         )
 
-        nw = round(w * scale)
-        nh = round(h * scale)
+        nw = max(1, round(w * scale))
+        nh = max(1, round(h * scale))
 
         px = (self.width - nw) // 2
         py = (self.height - nh) // 2
@@ -222,16 +364,19 @@ class ObjectDetector:
         output = np.squeeze(output)
 
         if output.ndim != 2:
+
             raise ValueError(
-                f"Unexpected output: {output.shape}"
+                f"Unexpected pose output: {output.shape}"
             )
 
         if output.shape[0] == 56:
+
             output = output.T
 
         if output.shape[1] != 56:
+
             raise ValueError(
-                f"Expected pose output: {output.shape}"
+                f"Expected 56 pose features: {output.shape}"
             )
 
         output = output[
@@ -241,6 +386,9 @@ class ObjectDetector:
         detections = []
 
         for row in output:
+
+            if not np.isfinite(row[:5]).all():
+                continue
 
             cx, cy, bw, bh = row[:4]
 
@@ -265,10 +413,17 @@ class ObjectDetector:
             if box[3] <= box[1]:
                 continue
 
-            kp = row[5:].reshape(17, 3).copy()
+            kp = row[5:].reshape(
+                17, 3
+            ).copy()
 
-            kp[:, 0] = (kp[:, 0] - px) / sx
-            kp[:, 1] = (kp[:, 1] - py) / sy
+            kp[:, 0] = (
+                kp[:, 0] - px
+            ) / sx
+
+            kp[:, 1] = (
+                kp[:, 1] - py
+            ) / sy
 
             detections.append({
                 "class": "person",
@@ -292,6 +447,7 @@ class ObjectDetector:
             )
 
             if not duplicate:
+
                 kept.append(det)
 
         return kept
@@ -323,6 +479,8 @@ class FeatureExtractor:
             dtype=np.float32
         )
 
+        print("MobileNetV3 feature extractor initialized")
+
     def extract(self, rgb, track):
 
         h, w = rgb.shape[:2]
@@ -331,6 +489,9 @@ class FeatureExtractor:
             track["box"],
             dtype=np.float32
         )
+
+        if not np.isfinite(box).all():
+            return None
 
         x1, y1, x2, y2 = box
 
@@ -341,9 +502,14 @@ class FeatureExtractor:
         y2 = min(h, int(np.ceil(y2)))
 
         if x2 <= x1 or y2 <= y1:
+
             return None
 
         crop = rgb[y1:y2, x1:x2]
+
+        if crop.size == 0:
+
+            return None
 
         image = Image.fromarray(crop).resize(
             (160, 160),
@@ -373,11 +539,21 @@ class FeatureExtractor:
             dtype=np.float32
         ).copy()
 
-        bw = max(box[2] - box[0], 1.0)
-        bh = max(box[3] - box[1], 1.0)
+        bw = max(
+            box[2] - box[0], 1.0
+        )
 
-        kp[:, 0] = (kp[:, 0] - box[0]) / bw
-        kp[:, 1] = (kp[:, 1] - box[1]) / bh
+        bh = max(
+            box[3] - box[1], 1.0
+        )
+
+        kp[:, 0] = (
+            kp[:, 0] - box[0]
+        ) / bw
+
+        kp[:, 1] = (
+            kp[:, 1] - box[1]
+        ) / bh
 
         invalid = (
             (kp[:, 2] < 0.30)
@@ -386,20 +562,26 @@ class FeatureExtractor:
 
         kp[invalid] = 0
 
-        features = np.concatenate(
-            [visual, kp.reshape(-1)]
-        ).astype(np.float32)
+        features = np.concatenate([
+            visual,
+            kp.reshape(-1)
+        ]).astype(np.float32)
 
         if features.size != FEATURE_SIZE:
+
             raise ValueError(
                 f"Unexpected feature size: {features.size}"
             )
+
+        if not np.isfinite(features).all():
+
+            return None
 
         return features
 
 
 # ==================================================
-# PERSON TRACKER
+# MULTI-PERSON TRACKER
 # ==================================================
 
 class Tracker:
@@ -419,9 +601,11 @@ class Tracker:
                 - self.tracks[tid]["last_seen"]
                 > self.max_age
             ):
+
                 del self.tracks[tid]
 
         ids = list(self.tracks)
+
         matched = set()
 
         if ids and detections:
@@ -468,7 +652,10 @@ class Tracker:
 
                     distance /= scale
 
-                    if overlap < 0.10 and distance > 0.30:
+                    if (
+                        overlap < 0.10
+                        and distance > 0.30
+                    ):
                         continue
 
                     cost[i, j] = (
@@ -476,7 +663,9 @@ class Tracker:
                         + 0.25 * distance
                     )
 
-            rows, cols = linear_sum_assignment(cost)
+            rows, cols = linear_sum_assignment(
+                cost
+            )
 
             for i, j in zip(rows, cols):
 
@@ -484,6 +673,7 @@ class Tracker:
                     continue
 
                 track = self.tracks[ids[i]]
+
                 det = detections[j]
 
                 dt = max(
@@ -506,8 +696,14 @@ class Tracker:
                     + 0.80 * det["box"]
                 )
 
-                track["raw_box"] = det["box"].copy()
-                track["keypoints"] = det["keypoints"].copy()
+                track["raw_box"] = (
+                    det["box"].copy()
+                )
+
+                track["keypoints"] = (
+                    det["keypoints"].copy()
+                )
+
                 track["score"] = det["score"]
                 track["last_seen"] = frame_id
                 track["hits"] += 1
@@ -517,9 +713,11 @@ class Tracker:
         for j, det in enumerate(detections):
 
             if j in matched:
+
                 continue
 
             tid = self.next_id
+
             self.next_id += 1
 
             self.tracks[tid] = {
@@ -555,7 +753,8 @@ class TheftAnalyzer:
         self.fps = float(fps)
 
         self.session = (
-            session if session is not None
+            session
+            if session is not None
             else create_session(ACTION_MODEL, 2)
         )
 
@@ -564,7 +763,8 @@ class TheftAnalyzer:
         )
 
         self.extractor = (
-            extractor if extractor is not None
+            extractor
+            if extractor is not None
             else FeatureExtractor()
         )
 
@@ -574,6 +774,16 @@ class TheftAnalyzer:
         self.alerts = []
         self.labels = {}
         self.scores = {}
+
+        self.peak_score = None
+        self.total_classifications = 0
+
+    def reset_state(self, state):
+
+        state["history"].clear()
+        state["positive"] = 0
+        state["negative"] = 0
+        state["active"] = False
 
     def update(self, tracks, frame_id, rgb):
 
@@ -607,10 +817,7 @@ class TheftAnalyzer:
 
             if frame_id - state["last"] > 1:
 
-                state["history"].clear()
-                state["positive"] = 0
-                state["negative"] = 0
-                state["active"] = False
+                self.reset_state(state)
 
             state["last"] = frame_id
 
@@ -622,10 +829,7 @@ class TheftAnalyzer:
 
                 self.labels[pid] = "Analyzing"
 
-                state["history"].clear()
-                state["positive"] = 0
-                state["negative"] = 0
-                state["active"] = False
+                self.reset_state(state)
 
                 continue
 
@@ -634,6 +838,7 @@ class TheftAnalyzer:
             if len(state["history"]) < SEQUENCE_LENGTH:
 
                 self.labels[pid] = "Analyzing"
+
                 continue
 
             sequence = np.stack(
@@ -645,6 +850,14 @@ class TheftAnalyzer:
                 {self.input_name: sequence}
             )[0][0]
 
+            if not np.isfinite(logits).all():
+
+                self.labels[pid] = "Analyzing"
+
+                self.reset_state(state)
+
+                continue
+
             exp = np.exp(
                 logits - np.max(logits)
             )
@@ -655,6 +868,20 @@ class TheftAnalyzer:
 
             self.scores[pid] = score
 
+            self.total_classifications += 1
+
+            if self.peak_score is None:
+
+                self.peak_score = score
+
+            else:
+
+                self.peak_score = max(
+                    self.peak_score,
+                    score
+                )
+
+            # Consecutive positive frames required.
             if score >= ALERT_THRESHOLD:
 
                 state["positive"] += 1
@@ -670,6 +897,7 @@ class TheftAnalyzer:
                 state["positive"] = 0
                 state["negative"] = 0
 
+            # Activate suspicious activity alert.
             if (
                 state["positive"] >= CONFIRM_FRAMES
                 and not state["active"]
@@ -687,21 +915,26 @@ class TheftAnalyzer:
                     "event_type": "possible_concealment",
                     "confidence": round(score, 4),
                     "label": (
-                        "Possible concealment - review required"
+                        "Possible concealment - "
+                        "review required"
                     )
                 }
 
                 self.alerts.append(alert)
 
                 if self.verbose:
+
                     print("ALERT:", alert)
 
+            # Clear active alert after sustained normal scores.
             if state["negative"] >= CLEAR_FRAMES:
+
                 state["active"] = False
 
             if state["active"]:
 
                 self.labels[pid] = "Suspicious"
+
                 active.add(pid)
 
             elif score <= NORMAL_THRESHOLD:
@@ -712,19 +945,22 @@ class TheftAnalyzer:
 
                 self.labels[pid] = "Analyzing"
 
+        # Remove stale track states.
         for pid in list(self.states):
 
             if (
-                frame_id - self.states[pid]["last"]
+                frame_id
+                - self.states[pid]["last"]
                 > self.fps * 5
             ):
+
                 del self.states[pid]
 
         return active
 
 
 # ==================================================
-# VISUALIZATION
+# FONT CONFIGURATION
 # ==================================================
 
 def load_font(size):
@@ -736,13 +972,21 @@ def load_font(size):
     ]:
 
         try:
-            return ImageFont.truetype(path, size)
+
+            return ImageFont.truetype(
+                path, size
+            )
 
         except OSError:
+
             continue
 
     return ImageFont.load_default()
 
+
+# ==================================================
+# SKELETON VISUALIZATION
+# ==================================================
 
 def valid_keypoint(kp, index):
 
@@ -755,10 +999,16 @@ def valid_keypoint(kp, index):
 def draw_skeleton(draw, kp, scale):
 
     if kp.shape != (17, 3):
+
         return
 
-    line_width = max(2, round(2 * scale))
-    radius = max(3, round(4 * scale))
+    line_width = max(
+        2, round(2 * scale)
+    )
+
+    radius = max(
+        3, round(4 * scale)
+    )
 
     if SHOW_SKELETON:
 
@@ -786,17 +1036,23 @@ def draw_skeleton(draw, kp, scale):
         for index in range(17):
 
             if not valid_keypoint(kp, index):
+
                 continue
 
-            x, y = map(float, kp[index, :2])
+            x, y = map(
+                float, kp[index, :2]
+            )
 
             if index <= 4:
+
                 color = FACE_COLOR
 
             elif index <= 10:
+
                 color = ARM_COLOR
 
             else:
+
                 color = LEG_COLOR
 
             draw.ellipse(
@@ -810,25 +1066,54 @@ def draw_skeleton(draw, kp, scale):
             )
 
 
-def draw_label(draw, box, label, font, width, height):
+# ==================================================
+# LABEL VISUALIZATION
+# ==================================================
+
+def draw_label(
+    draw,
+    box,
+    label,
+    font,
+    width,
+    height
+):
 
     padding = 5
 
     bounds = draw.textbbox(
-        (0, 0), label, font=font
+        (0, 0),
+        label,
+        font=font
     )
 
-    tw = bounds[2] - bounds[0] + padding * 2
-    th = bounds[3] - bounds[1] + padding * 2
+    tw = (
+        bounds[2]
+        - bounds[0]
+        + padding * 2
+    )
 
-    x = max(0, min(box[0], width - tw))
+    th = (
+        bounds[3]
+        - bounds[1]
+        + padding * 2
+    )
+
+    x = max(
+        0,
+        min(box[0], width - tw)
+    )
 
     y = box[1] - th
 
     if y < 0:
+
         y = box[1]
 
-    y = max(0, min(y, height - th))
+    y = max(
+        0,
+        min(y, height - th)
+    )
 
     draw.rectangle(
         (x, y, x + tw, y + th),
@@ -846,17 +1131,32 @@ def draw_label(draw, box, label, font, width, height):
     )
 
 
+# ==================================================
+# FRAME VISUALIZATION
+# ==================================================
+
 def visualize(
-    rgb, tracks, analyzer, frame_id,
-    active, font, panel_font, latency,
+    rgb,
+    tracks,
+    analyzer,
+    frame_id,
+    active,
+    font,
+    panel_font,
+    latency,
     processing_fps
 ):
 
     image = Image.fromarray(rgb)
+
     draw = ImageDraw.Draw(image)
 
     width, height = image.size
-    scale = max(0.75, height / 720.0)
+
+    scale = max(
+        0.75,
+        height / 720.0
+    )
 
     predictions = []
 
@@ -870,7 +1170,9 @@ def visualize(
 
         pid = int(track["id"])
 
-        x1, y1, x2, y2 = map(int, track["box"])
+        x1, y1, x2, y2 = map(
+            int, track["box"]
+        )
 
         box = [
             max(0, min(x1, width - 1)),
@@ -879,7 +1181,10 @@ def visualize(
             max(0, min(y2, height - 1))
         ]
 
-        if box[2] <= box[0] or box[3] <= box[1]:
+        if box[2] <= box[0]:
+            continue
+
+        if box[3] <= box[1]:
             continue
 
         kp = np.asarray(
@@ -888,7 +1193,8 @@ def visualize(
         )
 
         status = analyzer.labels.get(
-            pid, "Analyzing"
+            pid,
+            "Analyzing"
         )
 
         score = analyzer.scores.get(pid)
@@ -902,27 +1208,45 @@ def visualize(
         draw.rectangle(
             box,
             outline=color,
-            width=max(2, round(3 * scale))
+            width=max(
+                2,
+                round(3 * scale)
+            )
         )
 
-        draw_skeleton(draw, kp, scale)
+        draw_skeleton(
+            draw,
+            kp,
+            scale
+        )
 
         label = status
 
         if SHOW_PERSON_ID:
+
             label += f" | ID:{pid}"
 
         if SHOW_CONFIDENCE and score is not None:
 
             if status == "Suspicious":
+
                 label += f" {score * 100:.0f}%"
 
             elif status == "Normal":
-                label += f" {(1-score)*100:.0f}%"
+
+                label += f" {(1 - score) * 100:.0f}%"
+
+            else:
+
+                label += f" S:{score * 100:.0f}%"
 
         draw_label(
-            draw, box, label, font,
-            width, height
+            draw,
+            box,
+            label,
+            font,
+            width,
+            height
         )
 
         predictions.append({
@@ -939,7 +1263,8 @@ def visualize(
             "activity": status,
             "suspicious_score": (
                 round(score, 4)
-                if score is not None else None
+                if score is not None
+                else None
             ),
             "review_alert": pid in active
         })
@@ -954,6 +1279,8 @@ def visualize(
             f"Active review alerts: {len(active)}",
             f"Latency: {latency:.1f} ms",
             f"Processing FPS: {processing_fps:.1f}",
+            f"Alert threshold: {ALERT_THRESHOLD:.2f}",
+            f"Confirmation frames: {CONFIRM_FRAMES}",
             "CPU | Human review required"
         ]
 
@@ -966,17 +1293,25 @@ def visualize(
             width,
             max(
                 draw.textbbox(
-                    (0, 0), line, font=panel_font
+                    (0, 0),
+                    line,
+                    font=panel_font
                 )[2]
                 for line in lines
             ) + 20
         )
 
+        panel_height = min(
+            height,
+            len(lines) * line_height + 10
+        )
+
         draw.rectangle(
             (
-                0, 0,
+                0,
+                0,
                 panel_width,
-                min(height, len(lines) * line_height + 10)
+                panel_height
             ),
             fill="black"
         )
@@ -984,10 +1319,14 @@ def visualize(
         for index, line in enumerate(lines):
 
             draw.text(
-                (8, 5 + index * line_height),
+                (
+                    8,
+                    5 + index * line_height
+                ),
                 line,
                 fill=(
-                    NORMAL_COLOR if index == 0
+                    NORMAL_COLOR
+                    if index == 0
                     else "white"
                 ),
                 font=panel_font
@@ -997,14 +1336,19 @@ def visualize(
 
 
 # ==================================================
-# PERFORMANCE REPORT
+# PERFORMANCE UTILITIES
 # ==================================================
 
 def average(values):
 
+    if not len(values):
+
+        return 0.0
+
     return round(
-        float(np.mean(values)), 2
-    ) if len(values) else 0.0
+        float(np.mean(values)),
+        2
+    )
 
 
 def save_json(path, data):
@@ -1012,13 +1356,22 @@ def save_json(path, data):
     path = Path(path)
 
     path.parent.mkdir(
-        parents=True, exist_ok=True
+        parents=True,
+        exist_ok=True
     )
 
-    path.write_text(
-        json.dumps(data, indent=4),
+    temp = path.with_suffix(".tmp")
+
+    temp.write_text(
+        json.dumps(
+            data,
+            indent=4,
+            allow_nan=False
+        ),
         encoding="utf-8"
     )
+
+    temp.replace(path)
 
 
 # ==================================================
@@ -1037,17 +1390,24 @@ def process_video(
     input_path = Path(input_path)
 
     if not input_path.exists():
-        raise FileNotFoundError(input_path)
+
+        raise FileNotFoundError(
+            input_path
+        )
 
     if detector is None:
+
         detector = ObjectDetector()
 
     if extractor is None:
+
         extractor = FeatureExtractor()
 
     if action_session is None:
+
         action_session = create_session(
-            ACTION_MODEL, 2
+            ACTION_MODEL,
+            2
         )
 
     tracker = Tracker()
@@ -1073,10 +1433,25 @@ def process_video(
 
     with av.open(str(input_path)) as source:
 
+        if not source.streams.video:
+
+            raise RuntimeError(
+                "No video stream found."
+            )
+
         stream = source.streams.video[0]
 
-        rate = stream.average_rate or Fraction(25, 1)
+        rate = (
+            stream.average_rate
+            or Fraction(25, 1)
+        )
+
         fps = float(rate)
+
+        if not np.isfinite(fps) or fps <= 0:
+
+            rate = Fraction(25, 1)
+            fps = 25.0
 
         width = stream.width
         height = stream.height
@@ -1088,19 +1463,29 @@ def process_video(
             verbose=verbose
         )
 
-        scale = max(0.75, height / 720.0)
+        scale = max(
+            0.75,
+            height / 720.0
+        )
 
         font = load_font(
-            max(15, round(19 * scale))
+            max(
+                15,
+                round(19 * scale)
+            )
         )
 
         panel_font = load_font(
-            max(12, round(15 * scale))
+            max(
+                12,
+                round(15 * scale)
+            )
         )
 
         if output_path is not None:
 
             if width % 2 or height % 2:
+
                 raise ValueError(
                     "Output requires even video dimensions."
                 )
@@ -1113,11 +1498,13 @@ def process_video(
             )
 
             output = av.open(
-                str(output_path), mode="w"
+                str(output_path),
+                mode="w"
             )
 
             out_stream = output.add_stream(
-                "libx264", rate=rate
+                "libx264",
+                rate=rate
             )
 
             out_stream.width = width
@@ -1130,7 +1517,9 @@ def process_video(
                 "tune": "zerolatency"
             }
 
-        decoder = iter(source.decode(stream))
+        decoder = iter(
+            source.decode(stream)
+        )
 
         start_time = time.perf_counter()
 
@@ -1140,10 +1529,16 @@ def process_video(
 
                 frame_start = time.perf_counter()
 
+                # ------------------------------------------
+                # Decode every frame without skipping.
+                # ------------------------------------------
+
                 try:
+
                     frame = next(decoder)
 
                 except StopIteration:
+
                     break
 
                 rgb = frame.to_ndarray(
@@ -1151,40 +1546,69 @@ def process_video(
                 )
 
                 stages["decoding"].append(
-                    (time.perf_counter() - frame_start)
-                    * 1000
+                    (
+                        time.perf_counter()
+                        - frame_start
+                    ) * 1000
                 )
+
+                # ------------------------------------------
+                # Person detection and pose estimation.
+                # ------------------------------------------
 
                 t = time.perf_counter()
 
                 detections = detector.detect(rgb)
 
                 stages["detection"].append(
-                    (time.perf_counter() - t) * 1000
+                    (
+                        time.perf_counter() - t
+                    ) * 1000
                 )
+
+                # ------------------------------------------
+                # Multi-person tracking.
+                # ------------------------------------------
 
                 t = time.perf_counter()
 
                 tracks = tracker.update(
-                    detections, frame_count
+                    detections,
+                    frame_count
                 )
 
                 stages["tracking"].append(
-                    (time.perf_counter() - t) * 1000
+                    (
+                        time.perf_counter() - t
+                    ) * 1000
                 )
+
+                # ------------------------------------------
+                # MobileNet features and LSTM inference.
+                # ------------------------------------------
 
                 t = time.perf_counter()
 
                 active = analyzer.update(
-                    tracks, frame_count, rgb
+                    tracks,
+                    frame_count,
+                    rgb
                 )
 
                 stages["analysis"].append(
-                    (time.perf_counter() - t) * 1000
+                    (
+                        time.perf_counter() - t
+                    ) * 1000
                 )
 
                 if analyzer.scores:
+
                     classified_frames += 1
+
+                # ------------------------------------------
+                # Visualization and output video.
+                # Disabled during dataset evaluation.
+                # ------------------------------------------
 
                 if output is not None:
 
@@ -1193,7 +1617,8 @@ def process_video(
                     running_fps = (
                         (frame_count + 1)
                         / max(
-                            time.perf_counter() - start_time,
+                            time.perf_counter()
+                            - start_time,
                             1e-6
                         )
                     )
@@ -1213,45 +1638,64 @@ def process_video(
                     predictions.append({
                         "frame": frame_count,
                         "time_seconds": round(
-                            frame_count / fps, 3
+                            frame_count / fps,
+                            3
                         ),
                         "detections": frame_predictions
                     })
 
                     stages["drawing"].append(
-                        (time.perf_counter() - t) * 1000
+                        (
+                            time.perf_counter() - t
+                        ) * 1000
                     )
 
                     t = time.perf_counter()
 
                     out_frame = av.VideoFrame.from_ndarray(
-                        np.asarray(image, dtype=np.uint8),
+                        np.asarray(
+                            image,
+                            dtype=np.uint8
+                        ),
                         format="rgb24"
                     )
 
                     out_frame.pts = frame_count
+
                     out_frame.time_base = 1 / rate
 
-                    for packet in out_stream.encode(out_frame):
+                    for packet in out_stream.encode(
+                        out_frame
+                    ):
+
                         output.mux(packet)
 
                     stages["encoding"].append(
-                        (time.perf_counter() - t) * 1000
+                        (
+                            time.perf_counter() - t
+                        ) * 1000
                     )
 
+                # ------------------------------------------
+                # Frame processing latency.
+                # ------------------------------------------
+
                 latency = (
-                    time.perf_counter() - frame_start
+                    time.perf_counter()
+                    - frame_start
                 ) * 1000
 
                 latencies.append(latency)
 
                 previous_latency = latency
+
                 frame_count += 1
 
                 if verbose and frame_count % 25 == 0:
 
                     elapsed = max(
-                        time.perf_counter() - start_time,
+                        time.perf_counter()
+                        - start_time,
                         1e-6
                     )
 
@@ -1265,68 +1709,175 @@ def process_video(
             if output is not None:
 
                 for packet in out_stream.encode():
+
                     output.mux(packet)
 
         finally:
 
             if output is not None:
+
                 output.close()
 
-        elapsed = time.perf_counter() - start_time
+        elapsed = (
+            time.perf_counter()
+            - start_time
+        )
 
     if not latencies:
-        raise RuntimeError("No frames processed.")
+
+        raise RuntimeError(
+            "No frames processed."
+        )
 
     values = np.asarray(
-        latencies, dtype=np.float64
+        latencies,
+        dtype=np.float64
     )
 
-    processing_fps = frame_count / max(
-        elapsed, 1e-6
+    processing_fps = (
+        frame_count
+        / max(elapsed, 1e-6)
     )
 
     report = {
         "model": (
             "YOLO11n Pose + MobileNetV3-Small + LSTM"
         ),
+
         "device": "CPU",
         "runtime": "ONNX Runtime",
+
         "opencv_runtime": False,
         "frame_skipping": False,
-        "video_output_enabled": output_path is not None,
-        "resolution": [width, height],
+
+        "video_output_enabled": (
+            output_path is not None
+        ),
+
+        "resolution": [
+            width,
+            height
+        ],
+
         "frames_processed": frame_count,
+
         "classified_frames": classified_frames,
-        "source_fps": round(fps, 3),
+
+        "classified_frame_percent": round(
+            classified_frames
+            / max(frame_count, 1)
+            * 100,
+            2
+        ),
+
+        "total_person_classifications": (
+            analyzer.total_classifications
+        ),
+
+        "source_fps": round(
+            fps,
+            3
+        ),
+
         "video_duration_seconds": round(
-            frame_count / fps, 3
+            frame_count / fps,
+            3
         ),
-        "processing_fps": round(processing_fps, 2),
+
+        "processing_fps": round(
+            processing_fps,
+            2
+        ),
+
         "average_latency_ms": average(values),
+
+        "median_latency_ms": round(
+            float(np.median(values)),
+            2
+        ),
+
         "p95_latency_ms": round(
-            float(np.percentile(values, 95)), 2
+            float(
+                np.percentile(values, 95)
+            ),
+            2
         ),
+
         "p99_latency_ms": round(
-            float(np.percentile(values, 99)), 2
+            float(
+                np.percentile(values, 99)
+            ),
+            2
         ),
+
         "maximum_latency_ms": round(
-            float(values.max()), 2
+            float(values.max()),
+            2
         ),
+
+        "minimum_latency_ms": round(
+            float(values.min()),
+            2
+        ),
+
         "sub_second_percent": round(
-            float(np.mean(values < 1000)) * 100, 2
+            float(
+                np.mean(values < 1000)
+            ) * 100,
+            2
         ),
-        "processing_time_seconds": round(elapsed, 3),
+
+        "all_frames_sub_second": bool(
+            values.max() < 1000
+        ),
+
+        "processing_time_seconds": round(
+            elapsed,
+            3
+        ),
+
         "real_time_throughput": bool(
             processing_fps >= fps
         ),
+
         "possible_concealment_alerts": len(
             analyzer.alerts
+        ),
+
+        "peak_suspicious_score": (
+            round(analyzer.peak_score, 4)
+            if analyzer.peak_score is not None
+            else None
+        ),
+
+        "settings": {
+            "alert_threshold": ALERT_THRESHOLD,
+            "normal_threshold": NORMAL_THRESHOLD,
+            "confirm_frames": CONFIRM_FRAMES,
+            "clear_frames": CLEAR_FRAMES,
+            "sequence_length": SEQUENCE_LENGTH,
+            "feature_size": FEATURE_SIZE
+        },
+
+        "live_camera_latency_verified": False,
+
+        "latency_scope": (
+            "Decoding, detection, tracking, "
+            "classification, and optional rendering "
+            "and encoding. Excludes model loading "
+            "and final encoder flush."
+        ),
+
+        "timestamp_method": (
+            "Frame index divided by average source FPS"
         )
     }
 
     for name, times in stages.items():
 
-        report[f"average_{name}_ms"] = average(times)
+        report[
+            f"average_{name}_ms"
+        ] = average(times)
 
     return {
         "alerts": analyzer.alerts,
@@ -1342,16 +1893,58 @@ def process_video(
 
 def main():
 
-    RESULTS.mkdir(exist_ok=True)
+    RESULTS.mkdir(
+        parents=True,
+        exist_ok=True
+    )
 
-    print("=" * 60)
+    print("=" * 65)
     print("CCTV CONCEALMENT DETECTION")
+    print("YOLO11n Pose + MobileNetV3 + LSTM")
     print("CPU | No OpenCV runtime | No frame skipping")
-    print("=" * 60)
+    print("=" * 65)
+
+    # Automatically load validation-selected settings.
+    calibrated = load_calibrated_settings()
+
+    if not calibrated:
+
+        print(
+            "For calibrated inference, run:"
+        )
+
+        print(
+            "python evaluate.py --calibrate"
+        )
+
+    for path in [
+        POSE_MODEL,
+        FEATURE_MODEL,
+        ACTION_MODEL
+    ]:
+
+        if not path.exists():
+
+            raise FileNotFoundError(
+                f"Required model missing: {path}"
+            )
+
+    if not INPUT.exists():
+
+        raise FileNotFoundError(
+            f"Input video missing: {INPUT}"
+        )
+
+    print("\nInput video:", INPUT)
+    print("Alert threshold:", ALERT_THRESHOLD)
+    print("Normal threshold:", NORMAL_THRESHOLD)
+    print("Confirmation frames:", CONFIRM_FRAMES)
+    print("Sequence length:", SEQUENCE_LENGTH)
 
     result = process_video(
         INPUT,
-        output_path=OUTPUT
+        output_path=OUTPUT,
+        verbose=True
     )
 
     save_json(
@@ -1369,16 +1962,94 @@ def main():
         result["performance"]
     )
 
+    performance = result["performance"]
+
+    print("\n" + "=" * 65)
+    print("DETECTION COMPLETED")
+    print("=" * 65)
+
     print(
-        json.dumps(
-            result["performance"],
-            indent=4
-        )
+        "Frames processed:",
+        performance["frames_processed"]
     )
 
-    print("Output video:", OUTPUT)
-    print("Detection completed.")
+    print(
+        "Classified frames:",
+        performance["classified_frames"]
+    )
+
+    print(
+        "Possible concealment alerts:",
+        performance["possible_concealment_alerts"]
+    )
+
+    print(
+        "Average latency:",
+        performance["average_latency_ms"],
+        "ms"
+    )
+
+    print(
+        "P95 latency:",
+        performance["p95_latency_ms"],
+        "ms"
+    )
+
+    print(
+        "Maximum latency:",
+        performance["maximum_latency_ms"],
+        "ms"
+    )
+
+    print(
+        "Processing FPS:",
+        performance["processing_fps"]
+    )
+
+    print(
+        "Source FPS:",
+        performance["source_fps"]
+    )
+
+    print(
+        "Sub-second frames:",
+        performance["sub_second_percent"],
+        "%"
+    )
+
+    print(
+        "Real-time throughput:",
+        performance["real_time_throughput"]
+    )
+
+    print(
+        "Peak suspicious score:",
+        performance["peak_suspicious_score"]
+    )
+
+    print("\nOutput video:", OUTPUT)
+
+    print(
+        "Alerts:",
+        RESULTS / "alerts.json"
+    )
+
+    print(
+        "Predictions:",
+        RESULTS / "predictions.json"
+    )
+
+    print(
+        "Performance report:",
+        RESULTS / "performance_report.json"
+    )
+
+    print(
+        "\nAlerts indicate possible suspicious activity "
+        "and require human review."
+    )
 
 
 if __name__ == "__main__":
+
     main()

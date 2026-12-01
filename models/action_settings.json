@@ -1,0 +1,14 @@
+{
+    "alert_threshold": 0.8,
+    "normal_threshold": 0.4,
+    "confirm_frames": 3,
+    "clear_frames": 5,
+    "model_hashes": {
+        "pose": "ad945c7cdebe8dfd66b863a7d661dc9ec8e6013644138a4870bd9c1699bc5b1e",
+        "features": "62f350af955c85c405a48a6bef256727c512e8a206e63448efde4b9010f355d2",
+        "classifier": "38cfb175ca961c795c1f200d47cac75c97f1360ca0b827a8c85aef8a48436feb"
+    },
+    "manifest_hash": "b0e9d1f2ad274b456c17362dd6b372fb9fd98a33f0c215ab76be37e56e72850e",
+    "calibrated_on": "validation",
+    "specificity_floor_met": false
+}
