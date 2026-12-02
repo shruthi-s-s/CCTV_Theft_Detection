@@ -21,7 +21,7 @@ MODELS = ROOT / "models"
 RESULTS = ROOT / "results"
 DATA = ROOT / "training_data"
 
-MANIFEST = DATA / "expanded_manifest.json"
+MANIFEST = DATA / "compact_manifest.json"
 
 SETTINGS = MODELS / "action_settings.json"
 
@@ -31,12 +31,12 @@ DETAILS = RESULTS / "evaluation_details.json"
 CALIBRATION_REPORT = RESULTS / "calibration_report.json"
 
 THRESHOLDS = [
-    0.40, 0.45, 0.50, 0.55,
+    0.35, 0.40, 0.45, 0.50, 0.55,
     0.60, 0.65, 0.70, 0.75,
-    0.80, 0.85
+    0.80, 0.85, 0.90, 0.95
 ]
 
-CONFIRMATIONS = [2, 3, 4]
+CONFIRMATIONS = [2, 3, 4, 5, 6]
 
 TARGET_ACCURACY = 90.0
 TARGET_PRECISION = 90.0
@@ -270,6 +270,8 @@ def calibrate():
                 action_session
             )
 
+            if not result["classified_frames"]:
+                print("WARNING: no usable person sequences; counted as no alert")
             records.append({
                 "video": item["path"],
                 "actual": item["label"],
@@ -781,7 +783,7 @@ def evaluate():
                 for record in records
             ),
             "frame_skipping": False,
-            "device": "CPU",
+            "providers": records[0]["performance"]["providers"],
             "video_rendering_included": False,
             "live_camera_latency_verified": False
         },

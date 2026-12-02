@@ -1,0 +1,602 @@
+[
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main152_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0001.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main219_Trim4.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0002.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main217_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0003.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main199_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0004.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main155_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0005.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main167_Trim4.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0006.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main271_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0007.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main168_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0008.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main210_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0009.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main192_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0010.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main165_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0011.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main202_Trim5.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0012.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main286_Trim9.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0013.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main170_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0014.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main211_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0015.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main191_Trim4.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0016.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main211_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0017.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main140_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0018.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main249_Trim5.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0019.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main204_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0020.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main226_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0021.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main145_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0022.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main212_Trim5.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0023.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main198_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0024.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main212_Trim6.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0025.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main167_Trim7.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0026.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main282_Trim5.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0027.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main246_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0028.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main210_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0029.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main186_Trim5.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0030.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main205_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0031.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main124_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0032.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main270_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0033.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main191_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0034.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main206_Trim6.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0035.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main170_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0036.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main83_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0037.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main122_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0038.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main138_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0039.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main214_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\normal\\normal_0040.mp4",
+        "label": "normal",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main219_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\normal\\normal_0001.mp4",
+        "label": "normal",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main203_Trim5.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\normal\\normal_0002.mp4",
+        "label": "normal",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main146_Trim5.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\normal\\normal_0003.mp4",
+        "label": "normal",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main276_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\normal\\normal_0004.mp4",
+        "label": "normal",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main209_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\normal\\normal_0005.mp4",
+        "label": "normal",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main211_Trim9.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\normal\\normal_0006.mp4",
+        "label": "normal",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main119_Trim7.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\normal\\normal_0007.mp4",
+        "label": "normal",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main188_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\normal\\normal_0008.mp4",
+        "label": "normal",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main172_Trim4.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\normal\\normal_0009.mp4",
+        "label": "normal",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\normal\\main91_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\normal\\normal_0010.mp4",
+        "label": "normal",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main136_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0001.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main309_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0002.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main290_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0003.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main346_Trim7.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0004.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main412_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0005.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main311_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0006.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main358_Trim5.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0007.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main207_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0008.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main145_Trim7.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0009.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main183_Trim7.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0010.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main93_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0011.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main321_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0012.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main245_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0013.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main96_Trim4.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0014.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main117_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0015.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main198_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0016.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main257_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0017.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main307_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0018.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main367_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0019.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main202_Trim7.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0020.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main411_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0021.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main195_Trim7.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0022.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main291_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0023.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main96_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0024.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main273_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0025.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main273_Trim5.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0026.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main220_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0027.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main286_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0028.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main288_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0029.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main375_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0030.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main169_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0031.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main295_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0032.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main286_Trim4.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0033.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main286_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0034.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main330_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0035.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main195_Trim5.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0036.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main401_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0037.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main287_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0038.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main275_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0039.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main294_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\train\\suspicious\\suspicious_0040.mp4",
+        "label": "suspicious",
+        "split": "train"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main284_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\suspicious\\suspicious_0001.mp4",
+        "label": "suspicious",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main177_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\suspicious\\suspicious_0002.mp4",
+        "label": "suspicious",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main121_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\suspicious\\suspicious_0003.mp4",
+        "label": "suspicious",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main345_Trim5.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\suspicious\\suspicious_0004.mp4",
+        "label": "suspicious",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main339_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\suspicious\\suspicious_0005.mp4",
+        "label": "suspicious",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main308_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\suspicious\\suspicious_0006.mp4",
+        "label": "suspicious",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main323_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\suspicious\\suspicious_0007.mp4",
+        "label": "suspicious",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main268_Trim2.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\suspicious\\suspicious_0008.mp4",
+        "label": "suspicious",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main71_Trim1.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\suspicious\\suspicious_0009.mp4",
+        "label": "suspicious",
+        "split": "val"
+    },
+    {
+        "source": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\dataset\\shoplifting\\main305_Trim3.mp4",
+        "destination": "C:\\Users\\shrut\\OneDrive\\Documents\\CCTV_Theft_Detection\\training_data\\val\\suspicious\\suspicious_0010.mp4",
+        "label": "suspicious",
+        "split": "val"
+    }
+]

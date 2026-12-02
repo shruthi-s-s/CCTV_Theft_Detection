@@ -160,6 +160,11 @@ def load_calibrated_settings():
 
                 return False
 
+        manifest = json.loads((ROOT / "training_data" / "compact_manifest.json").read_text(encoding="utf-8"))
+        digest = hashlib.sha256(json.dumps(manifest, sort_keys=True).encode()).hexdigest()
+        if settings.get("manifest_hash") != digest:
+            print("Calibration manifest mismatch")
+            return False
         alert = float(
             settings["alert_threshold"]
         )
@@ -235,11 +240,18 @@ def create_session(path, threads=2):
         ort.GraphOptimizationLevel.ORT_ENABLE_ALL
     )
 
-    return ort.InferenceSession(
-        str(path),
-        sess_options=options,
-        providers=["CPUExecutionProvider"]
-    )
+    available = ort.get_available_providers()
+    providers = [x for x in ("CUDAExecutionProvider", "DmlExecutionProvider", "OpenVINOExecutionProvider", "CPUExecutionProvider") if x in available]
+    if "DmlExecutionProvider" in providers:
+        options.enable_mem_pattern = False
+        options.execution_mode = ort.ExecutionMode.ORT_SEQUENTIAL
+    try:
+        session = ort.InferenceSession(str(path), sess_options=options, providers=providers)
+    except Exception as error:
+        print("Provider initialization failed; CPU fallback:", error)
+        session = ort.InferenceSession(str(path), providers=["CPUExecutionProvider"])
+    print(path.name, "session providers:", session.get_providers())
+    return session
 
 
 # ==================================================
@@ -314,7 +326,7 @@ class ObjectDetector:
 
         self.confidence = confidence
 
-        print("YOLO11n Pose CPU initialized")
+        print("YOLO11n Pose initialized")
 
     def detect(self, rgb):
 
@@ -1146,198 +1158,22 @@ def visualize(
     latency,
     processing_fps
 ):
-
+    predictions = [{"person_id": int(pid), "score": float(score),
+                    "active": pid in active} for pid, score in analyzer.scores.items()]
+    if not active:
+        return rgb, predictions
     image = Image.fromarray(rgb)
-
     draw = ImageDraw.Draw(image)
-
-    width, height = image.size
-
-    scale = max(
-        0.75,
-        height / 720.0
-    )
-
-    predictions = []
-
-    for track in tracks:
-
-        if track["hits"] < 2:
-            continue
-
-        if track["last_seen"] != frame_id:
-            continue
-
-        pid = int(track["id"])
-
-        x1, y1, x2, y2 = map(
-            int, track["box"]
-        )
-
-        box = [
-            max(0, min(x1, width - 1)),
-            max(0, min(y1, height - 1)),
-            max(0, min(x2, width - 1)),
-            max(0, min(y2, height - 1))
-        ]
-
-        if box[2] <= box[0]:
-            continue
-
-        if box[3] <= box[1]:
-            continue
-
-        kp = np.asarray(
-            track["keypoints"],
-            dtype=np.float32
-        )
-
-        status = analyzer.labels.get(
-            pid,
-            "Analyzing"
-        )
-
-        score = analyzer.scores.get(pid)
-
-        color = {
-            "Normal": NORMAL_COLOR,
-            "Suspicious": SUSPICIOUS_COLOR,
-            "Analyzing": ANALYZING_COLOR
-        }[status]
-
-        draw.rectangle(
-            box,
-            outline=color,
-            width=max(
-                2,
-                round(3 * scale)
-            )
-        )
-
-        draw_skeleton(
-            draw,
-            kp,
-            scale
-        )
-
-        label = status
-
-        if SHOW_PERSON_ID:
-
-            label += f" | ID:{pid}"
-
-        if SHOW_CONFIDENCE and score is not None:
-
-            if status == "Suspicious":
-
-                label += f" {score * 100:.0f}%"
-
-            elif status == "Normal":
-
-                label += f" {(1 - score) * 100:.0f}%"
-
-            else:
-
-                label += f" S:{score * 100:.0f}%"
-
-        draw_label(
-            draw,
-            box,
-            label,
-            font,
-            width,
-            height
-        )
-
-        predictions.append({
-            "id": pid,
-            "class": "person",
-            "box": box,
-            "score": float(track["score"]),
-            "keypoints": np.nan_to_num(
-                kp,
-                nan=0.0,
-                posinf=0.0,
-                neginf=0.0
-            ).tolist(),
-            "activity": status,
-            "suspicious_score": (
-                round(score, 4)
-                if score is not None
-                else None
-            ),
-            "review_alert": pid in active
-        })
-
-    if SHOW_INFO_PANEL:
-
-        lines = [
-            "CCTV CONCEALMENT DETECTION",
-            "YOLO11 Pose + MobileNetV3 + LSTM",
-            f"Frame: {frame_id}",
-            f"Total alerts: {len(analyzer.alerts)}",
-            f"Active review alerts: {len(active)}",
-            f"Latency: {latency:.1f} ms",
-            f"Processing FPS: {processing_fps:.1f}",
-            f"Alert threshold: {ALERT_THRESHOLD:.2f}",
-            f"Confirmation frames: {CONFIRM_FRAMES}",
-            "CPU | Human review required"
-        ]
-
-        line_height = max(
-            18,
-            getattr(panel_font, "size", 12) + 5
-        )
-
-        panel_width = min(
-            width,
-            max(
-                draw.textbbox(
-                    (0, 0),
-                    line,
-                    font=panel_font
-                )[2]
-                for line in lines
-            ) + 20
-        )
-
-        panel_height = min(
-            height,
-            len(lines) * line_height + 10
-        )
-
-        draw.rectangle(
-            (
-                0,
-                0,
-                panel_width,
-                panel_height
-            ),
-            fill="black"
-        )
-
-        for index, line in enumerate(lines):
-
-            draw.text(
-                (
-                    8,
-                    5 + index * line_height
-                ),
-                line,
-                fill=(
-                    NORMAL_COLOR
-                    if index == 0
-                    else "white"
-                ),
-                font=panel_font
-            )
-
+    message = "THEFT ALERT - REVIEW REQUIRED"
+    size = max(10, min(48, image.width // 20))
+    banner_font = load_font(size)
+    while size > 8 and draw.textbbox((0,0), message, font=banner_font)[2] > image.width - 12:
+        size -= 1
+        banner_font = load_font(size)
+    draw.rectangle((0, 0, image.width, size + 18), fill="#C00000")
+    draw.text((image.width // 2, (size+18)//2), message, font=banner_font, fill="white", anchor="mm")
     return image, predictions
 
-
-# ==================================================
-# PERFORMANCE UTILITIES
-# ==================================================
 
 def average(values):
 
@@ -1859,6 +1695,9 @@ def process_video(
             "feature_size": FEATURE_SIZE
         },
 
+        "providers": {"pose": detector.session.get_providers(), "features": extractor.session.get_providers(), "classifier": action_session.get_providers()},
+        "minimum_temporal_observation_seconds": (SEQUENCE_LENGTH + CONFIRM_FRAMES - 2) / fps,
+        "event_detection_delay_verified": False,
         "live_camera_latency_verified": False,
 
         "latency_scope": (
@@ -1901,7 +1740,7 @@ def main():
     print("=" * 65)
     print("CCTV CONCEALMENT DETECTION")
     print("YOLO11n Pose + MobileNetV3 + LSTM")
-    print("CPU | No OpenCV runtime | No frame skipping")
+    print("Automatic providers | No OpenCV runtime | No frame skipping")
     print("=" * 65)
 
     # Automatically load validation-selected settings.
@@ -1916,6 +1755,7 @@ def main():
         print(
             "python evaluate.py --calibrate"
         )
+        raise RuntimeError("Valid calibration required")
 
     for path in [
         POSE_MODEL,

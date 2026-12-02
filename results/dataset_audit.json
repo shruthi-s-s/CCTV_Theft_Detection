@@ -1,0 +1,2574 @@
+{
+    "expanded_manifest.json": {
+        "total_videos": 973,
+        "source_groups": 447,
+        "class_counts": {
+            "train/normal": 314,
+            "val/normal": 68,
+            "test/normal": 68,
+            "train/shoplifting": 367,
+            "val/shoplifting": 78,
+            "test/shoplifting": 78
+        },
+        "missing_files": [],
+        "changed_files": [],
+        "exact_duplicates": {},
+        "conflicting_labels": {},
+        "exact_cross_split_overlap": {},
+        "recording_group_overlap": {
+            "main217": [
+                {
+                    "path": "dataset/normal/main217_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main217_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main217_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main186": [
+                {
+                    "path": "dataset/normal/main186_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main186_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main186_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main186_Trim3.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main186_Trim4.mp4",
+                    "split": "train"
+                }
+            ],
+            "main198": [
+                {
+                    "path": "dataset/normal/main198_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main198_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main198_Trim3.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main198_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main198_Trim5.mp4",
+                    "split": "val"
+                }
+            ],
+            "main212": [
+                {
+                    "path": "dataset/normal/main212_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main212_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main212_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main212_Trim4.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main212_Trim1.mp4",
+                    "split": "val"
+                }
+            ],
+            "main192": [
+                {
+                    "path": "dataset/normal/main192_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main192_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main192_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main192_Trim4.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main192_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main192_Trim3.mp4",
+                    "split": "train"
+                }
+            ],
+            "main191": [
+                {
+                    "path": "dataset/normal/main191_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main191_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main191_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main191_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main191_Trim6.mp4",
+                    "split": "test"
+                }
+            ],
+            "main203": [
+                {
+                    "path": "dataset/normal/main203_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main203_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main203_Trim9.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main203_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/normal/main203_Trim3.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main203_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main203_Trim8.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main203_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main203_Trim2.mp4",
+                    "split": "val"
+                }
+            ],
+            "main167": [
+                {
+                    "path": "dataset/normal/main167_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main167_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main167_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main167_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main167_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main167_Trim2.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/normal/main167_Trim5.mp4",
+                    "split": "test"
+                }
+            ],
+            "main270": [
+                {
+                    "path": "dataset/normal/main270_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main270_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main270_Trim3.mp4",
+                    "split": "val"
+                }
+            ],
+            "main210": [
+                {
+                    "path": "dataset/normal/main210_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main210_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main210_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main210_Trim8.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main210_Trim5.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main210_Trim6.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main210_Trim4.mp4",
+                    "split": "val"
+                }
+            ],
+            "main204": [
+                {
+                    "path": "dataset/normal/main204_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main204_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main204_Trim5.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main204_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main204_Trim1.mp4",
+                    "split": "train"
+                }
+            ],
+            "main276": [
+                {
+                    "path": "dataset/normal/main276_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main276_Trim2.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main276_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main226": [
+                {
+                    "path": "dataset/normal/main226_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main226_Trim4.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main226_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main226_Trim3.mp4",
+                    "split": "val"
+                }
+            ],
+            "main206": [
+                {
+                    "path": "dataset/normal/main206_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main206_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main206_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main206_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main206_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main206_Trim8.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main206_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main206_Trim4.mp4",
+                    "split": "train"
+                }
+            ],
+            "main211": [
+                {
+                    "path": "dataset/normal/main211_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main211_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main211_Trim9.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main211_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main211_Trim8.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main211_Trim5.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main211_Trim3.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/normal/main211_Trim7.mp4",
+                    "split": "test"
+                }
+            ],
+            "main146": [
+                {
+                    "path": "dataset/normal/main146_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main146_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main146_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main146_Trim2.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main146_Trim1.mp4",
+                    "split": "val"
+                }
+            ],
+            "main214": [
+                {
+                    "path": "dataset/normal/main214_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main214_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main214_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main214_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main214_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main214_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main219": [
+                {
+                    "path": "dataset/normal/main219_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main219_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main219_Trim3.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main219_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main219_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main219_Trim5.mp4",
+                    "split": "train"
+                }
+            ],
+            "main205": [
+                {
+                    "path": "dataset/normal/main205_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main205_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main205_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main202": [
+                {
+                    "path": "dataset/normal/main202_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main202_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main202_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main202_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main202_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main202_Trim2.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main202_Trim4.mp4",
+                    "split": "test"
+                }
+            ],
+            "main209": [
+                {
+                    "path": "dataset/normal/main209_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main209_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main209_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main119": [
+                {
+                    "path": "dataset/normal/main119_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main119_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main119_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main119_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main119_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main119_Trim3.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main119_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main249": [
+                {
+                    "path": "dataset/normal/main249_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main249_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main249_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main249_Trim3d.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main249_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main249_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main145": [
+                {
+                    "path": "dataset/normal/main145_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main145_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main145_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main145_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main145_Trim4.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main145_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main145_Trim5.mp4",
+                    "split": "train"
+                }
+            ],
+            "main199": [
+                {
+                    "path": "dataset/normal/main199_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main199_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main199_Trim5.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main199_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main199_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main152": [
+                {
+                    "path": "dataset/normal/main152_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main152_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main286": [
+                {
+                    "path": "dataset/normal/main286_Trim9.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main286_Trim6.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main286_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main286_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main286_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main286_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main286_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main286_Trim10.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main286_Trim7.mp4",
+                    "split": "train"
+                }
+            ],
+            "main282": [
+                {
+                    "path": "dataset/normal/main282_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main282_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main282_Trim8.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main282_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/normal/main282_Trim3.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main282_Trim9.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main282_Trim11.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main282_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main282_Trim10.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main282_Trim4.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main282_Trim6.mp4",
+                    "split": "test"
+                }
+            ],
+            "main91": [
+                {
+                    "path": "dataset/normal/main91_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main91_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main91_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main196": [
+                {
+                    "path": "dataset/normal/main196_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main196_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main196_Trim9.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main196_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main196_Trim7.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/normal/main196_Trim5.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main196_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main196_Trim8.mp4",
+                    "split": "test"
+                }
+            ],
+            "main77": [
+                {
+                    "path": "dataset/normal/main77_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main77_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main77_Trim3d.mp4",
+                    "split": "val"
+                }
+            ],
+            "main261": [
+                {
+                    "path": "dataset/normal/main261_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main261_Trim2.mp4",
+                    "split": "val"
+                }
+            ],
+            "main215": [
+                {
+                    "path": "dataset/normal/main215_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main215_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main215_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main215_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main215_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main215_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main215_Trim6.mp4",
+                    "split": "test"
+                }
+            ],
+            "main208": [
+                {
+                    "path": "dataset/normal/main208_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main208_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main208_Trim3.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main208_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main208_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main208_Trim4.mp4",
+                    "split": "train"
+                }
+            ],
+            "main148": [
+                {
+                    "path": "dataset/normal/main148_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main148_Trim2.mp4",
+                    "split": "val"
+                }
+            ],
+            "main273": [
+                {
+                    "path": "dataset/normal/main273_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main273_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main273_Trim4.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main273_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main273_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main273_Trim1.mp4",
+                    "split": "train"
+                }
+            ],
+            "main283": [
+                {
+                    "path": "dataset/normal/main283_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main283_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main283_Trim2.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main283_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main283_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main283_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main283_Trim5.mp4",
+                    "split": "train"
+                }
+            ],
+            "main190": [
+                {
+                    "path": "dataset/normal/main190_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main190_Trim5.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main190_Trim4.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main190_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main112": [
+                {
+                    "path": "dataset/normal/main112_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main112_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main112_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main112_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main147": [
+                {
+                    "path": "dataset/normal/main147_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main147_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main147_Trim2.mp4",
+                    "split": "val"
+                }
+            ],
+            "main130": [
+                {
+                    "path": "dataset/normal/main130_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main130_Trim2.mp4",
+                    "split": "val"
+                }
+            ],
+            "main213": [
+                {
+                    "path": "dataset/normal/main213_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main213_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main213_Trim3.mp4",
+                    "split": "val"
+                }
+            ],
+            "main131": [
+                {
+                    "path": "dataset/normal/main131_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main131_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main131_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main131_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main131_Trim6.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main131_Trim2.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/normal/main131_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main179": [
+                {
+                    "path": "dataset/normal/main179_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main179_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main179_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main265": [
+                {
+                    "path": "dataset/normal/main265_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main265_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main265_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main265_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main265_Trim6.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main265_Trim7.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main265_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main216": [
+                {
+                    "path": "dataset/normal/main216_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main216_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main216_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main216_Trim4.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main216_Trim5.mp4",
+                    "split": "val"
+                }
+            ],
+            "main169": [
+                {
+                    "path": "dataset/normal/main169_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main169_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main169_Trim3.mp4",
+                    "split": "train"
+                }
+            ],
+            "main194": [
+                {
+                    "path": "dataset/normal/main194_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main194_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main194_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main194_Trim4.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main194_Trim7.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/normal/main194_Trim3.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main194_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main194_Trim8.mp4",
+                    "split": "val"
+                }
+            ],
+            "main132": [
+                {
+                    "path": "dataset/normal/main132_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main132_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main132_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main132_Trim3.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main132_Trim4.mp4",
+                    "split": "test"
+                }
+            ],
+            "main272": [
+                {
+                    "path": "dataset/normal/main272_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main272_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main272_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main272_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main272_Trim2.mp4",
+                    "split": "train"
+                }
+            ],
+            "main144": [
+                {
+                    "path": "dataset/normal/main144_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main144_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main144_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main144_Trim3.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main144_Trim6.mp4",
+                    "split": "test"
+                }
+            ],
+            "main180": [
+                {
+                    "path": "dataset/normal/main180_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main180_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main183": [
+                {
+                    "path": "dataset/normal/main183_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main183_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main183_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main183_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main183_Trim4.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main183_Trim8.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main183_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main183_Trim6.mp4",
+                    "split": "train"
+                }
+            ],
+            "main279": [
+                {
+                    "path": "dataset/normal/main279_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main279_Trim3.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main279_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main279_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main106": [
+                {
+                    "path": "dataset/normal/main106_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main106_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main106_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main115": [
+                {
+                    "path": "dataset/normal/main115_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main115_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main115_Trim2.mp4",
+                    "split": "val"
+                }
+            ],
+            "main238": [
+                {
+                    "path": "dataset/normal/main238_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main238_Trim2.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main238_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main238_Trim3.mp4",
+                    "split": "train"
+                }
+            ],
+            "main156": [
+                {
+                    "path": "dataset/normal/main156_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main156_Trim2.mp4",
+                    "split": "val"
+                }
+            ],
+            "main287": [
+                {
+                    "path": "dataset/normal/main287_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main287_Trim4.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main287_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main287_Trim10.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main287_Trim3.mp4",
+                    "split": "train"
+                }
+            ],
+            "main123": [
+                {
+                    "path": "dataset/normal/main123_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main123_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main123_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main123_Trim4.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main123_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main184": [
+                {
+                    "path": "dataset/normal/main184_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main184_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main184_Trim8.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main184_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main184_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main184_Trim3.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main184_Trim10.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/normal/main184_Trim9.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/normal/main184_Trim7.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main184_Trim5.mp4",
+                    "split": "test"
+                }
+            ],
+            "main73": [
+                {
+                    "path": "dataset/normal/main73_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main73_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main264": [
+                {
+                    "path": "dataset/normal/main264_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main264_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main264_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main154": [
+                {
+                    "path": "dataset/normal/main154_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main154_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main107": [
+                {
+                    "path": "dataset/normal/main107_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main107_Trim4.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main107_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main107_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main107_Trim6.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main107_Trim5.mp4",
+                    "split": "test"
+                }
+            ],
+            "main100": [
+                {
+                    "path": "dataset/normal/main100_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main100_Trim4.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main100_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main100_Trim3.mp4",
+                    "split": "val"
+                }
+            ],
+            "main222": [
+                {
+                    "path": "dataset/normal/main222_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main222_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main222_Trim4.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main222_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main189": [
+                {
+                    "path": "dataset/normal/main189_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main189_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main189_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main189_Trim4.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main189_Trim2.mp4",
+                    "split": "train"
+                }
+            ],
+            "main220": [
+                {
+                    "path": "dataset/normal/main220_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main220_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main220_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main220_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main220_Trim6.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main220_Trim5.mp4",
+                    "split": "test"
+                }
+            ],
+            "main150": [
+                {
+                    "path": "dataset/normal/main150_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main150_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main150_Trim3d.mp4",
+                    "split": "train"
+                }
+            ],
+            "main224": [
+                {
+                    "path": "dataset/normal/main224_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main224_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main171": [
+                {
+                    "path": "dataset/normal/main171_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main171_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main193": [
+                {
+                    "path": "dataset/normal/main193_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main193_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main193_Trim2.mp4",
+                    "split": "train"
+                }
+            ],
+            "main162": [
+                {
+                    "path": "dataset/normal/main162_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main162_Trim2.mp4",
+                    "split": "val"
+                }
+            ],
+            "main127": [
+                {
+                    "path": "dataset/normal/main127_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main127_Trim2.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main127_Trim3.mp4",
+                    "split": "train"
+                }
+            ],
+            "main285": [
+                {
+                    "path": "dataset/normal/main285_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main285_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main285_Trim2.mp4",
+                    "split": "val"
+                }
+            ],
+            "main126": [
+                {
+                    "path": "dataset/normal/main126_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main126_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main126_Trim4.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main126_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main195": [
+                {
+                    "path": "dataset/normal/main195_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main195_Trim6.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main195_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main195_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main195_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main195_Trim3.mp4",
+                    "split": "train"
+                }
+            ],
+            "main103": [
+                {
+                    "path": "dataset/normal/main103_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main103_Trim3.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main103_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main103_Trim4.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/normal/main103_Trim5.mp4",
+                    "split": "test"
+                }
+            ],
+            "main258": [
+                {
+                    "path": "dataset/normal/main258_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main258_Trim3.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main258_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main258_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main258_Trim4.mp4",
+                    "split": "test"
+                }
+            ],
+            "main236": [
+                {
+                    "path": "dataset/normal/main236_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main236_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main236_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main113": [
+                {
+                    "path": "dataset/normal/main113_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main113_Trim2.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main113_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main207": [
+                {
+                    "path": "dataset/normal/main207_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main207_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main207_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main259": [
+                {
+                    "path": "dataset/normal/main259_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main259_Trim3.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main259_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main225": [
+                {
+                    "path": "dataset/normal/main225_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main225_Trim2.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main225_Trim1.mp4",
+                    "split": "val"
+                }
+            ],
+            "main185": [
+                {
+                    "path": "dataset/normal/main185_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/normal/main185_Trim2.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main185_Trim3.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main185_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main96": [
+                {
+                    "path": "dataset/normal/main96_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main96_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main96_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main96_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main166": [
+                {
+                    "path": "dataset/normal/main166_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main166_Trim2.mp4",
+                    "split": "train"
+                }
+            ],
+            "main129": [
+                {
+                    "path": "dataset/normal/main129_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main129_Trim2.mp4",
+                    "split": "train"
+                }
+            ],
+            "main135": [
+                {
+                    "path": "dataset/normal/main135_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/normal/main135_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main201": [
+                {
+                    "path": "dataset/normal/main201_Trim1.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main201_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main201_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main201_Trim4.mp4",
+                    "split": "test"
+                }
+            ],
+            "main109": [
+                {
+                    "path": "dataset/normal/main109_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main109_Trim2.mp4",
+                    "split": "train"
+                }
+            ],
+            "main182": [
+                {
+                    "path": "dataset/normal/main182_Trim.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main182_Trim2.mp4",
+                    "split": "train"
+                }
+            ],
+            "main181": [
+                {
+                    "path": "dataset/normal/main181_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main181_Trim2.mp4",
+                    "split": "train"
+                }
+            ],
+            "main231": [
+                {
+                    "path": "dataset/normal/main231_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main231_Trim2.mp4",
+                    "split": "train"
+                }
+            ],
+            "main229": [
+                {
+                    "path": "dataset/normal/main229_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main229_Trim2.mp4",
+                    "split": "train"
+                }
+            ],
+            "main262": [
+                {
+                    "path": "dataset/normal/main262_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main262_Trim2.mp4",
+                    "split": "val"
+                }
+            ],
+            "main241": [
+                {
+                    "path": "dataset/normal/main241_Trim1.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main241_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main241_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main241_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main308": [
+                {
+                    "path": "dataset/shoplifting/main308_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main308_Trim4.mp4",
+                    "split": "val"
+                }
+            ],
+            "main339": [
+                {
+                    "path": "dataset/shoplifting/main339_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main339_Trim3.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main339_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main117": [
+                {
+                    "path": "dataset/shoplifting/main117_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main117_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main117_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main295": [
+                {
+                    "path": "dataset/shoplifting/main295_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main295_Trim3.mp4",
+                    "split": "val"
+                }
+            ],
+            "main358": [
+                {
+                    "path": "dataset/shoplifting/main358_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main358_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main358_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main358_Trim3.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main358_Trim4.mp4",
+                    "split": "test"
+                }
+            ],
+            "main321": [
+                {
+                    "path": "dataset/shoplifting/main321_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main321_Trim4.mp4",
+                    "split": "test"
+                }
+            ],
+            "main121": [
+                {
+                    "path": "dataset/shoplifting/main121_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main121_Trim1d.mp4",
+                    "split": "val"
+                }
+            ],
+            "main268": [
+                {
+                    "path": "dataset/shoplifting/main268_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main268_Trim1.mp4",
+                    "split": "val"
+                }
+            ],
+            "main411": [
+                {
+                    "path": "dataset/shoplifting/main411_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main411_Trim1.mp4",
+                    "split": "val"
+                }
+            ],
+            "main290": [
+                {
+                    "path": "dataset/shoplifting/main290_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main290_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main290_Trim6.mp4",
+                    "split": "test"
+                }
+            ],
+            "main345": [
+                {
+                    "path": "dataset/shoplifting/main345_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main345_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main345_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main345_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main345_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main412": [
+                {
+                    "path": "dataset/shoplifting/main412_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main412_Trim2.mp4",
+                    "split": "val"
+                }
+            ],
+            "main346": [
+                {
+                    "path": "dataset/shoplifting/main346_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main346_Trim8.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main346_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main346_Trim4.mp4",
+                    "split": "test"
+                }
+            ],
+            "main362": [
+                {
+                    "path": "dataset/shoplifting/main362_Trim8.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main362_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main362_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main362_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main357": [
+                {
+                    "path": "dataset/shoplifting/main357_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main357_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main357_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main357_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main357_Trim4.mp4",
+                    "split": "val"
+                }
+            ],
+            "main338": [
+                {
+                    "path": "dataset/shoplifting/main338_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main338_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main338_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main338_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main338_Trim1.mp4",
+                    "split": "val"
+                }
+            ],
+            "main292": [
+                {
+                    "path": "dataset/shoplifting/main292_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main292_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main292_Trim1.mp4",
+                    "split": "val"
+                }
+            ],
+            "main377": [
+                {
+                    "path": "dataset/shoplifting/main377_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main377_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main377_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main377_Trim6.mp4",
+                    "split": "val"
+                }
+            ],
+            "main228": [
+                {
+                    "path": "dataset/shoplifting/main228_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main228_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main407": [
+                {
+                    "path": "dataset/shoplifting/main407_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main407_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main407_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main407_Trim3.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main407_Trim6.mp4",
+                    "split": "val"
+                }
+            ],
+            "main313": [
+                {
+                    "path": "dataset/shoplifting/main313_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main313_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main313_Trim2.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main313_Trim4.mp4",
+                    "split": "test"
+                }
+            ],
+            "main320": [
+                {
+                    "path": "dataset/shoplifting/main320_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main320_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main340": [
+                {
+                    "path": "dataset/shoplifting/main340_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main340_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main340_Trim4.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main340_Trim2.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main340_Trim6.mp4",
+                    "split": "test"
+                }
+            ],
+            "main255": [
+                {
+                    "path": "dataset/shoplifting/main255_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main255_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main289": [
+                {
+                    "path": "dataset/shoplifting/main289_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main289_Trim7.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main289_Trim3.mp4",
+                    "split": "val"
+                }
+            ],
+            "main370": [
+                {
+                    "path": "dataset/shoplifting/main370_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main370_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main370_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main370_Trim5.mp4",
+                    "split": "val"
+                }
+            ],
+            "main318": [
+                {
+                    "path": "dataset/shoplifting/main318_Trim5.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main318_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main318_Trim7.mp4",
+                    "split": "val"
+                }
+            ],
+            "main98": [
+                {
+                    "path": "dataset/shoplifting/main98_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main98_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main133": [
+                {
+                    "path": "dataset/shoplifting/main133_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main133_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main133_Trim4.mp4",
+                    "split": "val"
+                }
+            ],
+            "main95": [
+                {
+                    "path": "dataset/shoplifting/main95_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main95_Trim1.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main95_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main336": [
+                {
+                    "path": "dataset/shoplifting/main336_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main336_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main336_Trim6.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main336_Trim5.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main336_Trim3.mp4",
+                    "split": "test"
+                }
+            ],
+            "main355": [
+                {
+                    "path": "dataset/shoplifting/main355_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main355_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main368": [
+                {
+                    "path": "dataset/shoplifting/main368_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main368_Trim4.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main368_Trim2.mp4",
+                    "split": "test"
+                },
+                {
+                    "path": "dataset/shoplifting/main368_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main99": [
+                {
+                    "path": "dataset/shoplifting/main99_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main99_Trim1.mp4",
+                    "split": "test"
+                }
+            ],
+            "main297": [
+                {
+                    "path": "dataset/shoplifting/main297_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main297_Trim1.mp4",
+                    "split": "val"
+                }
+            ],
+            "main239": [
+                {
+                    "path": "dataset/shoplifting/main239_Trim2.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main239_Trim1.mp4",
+                    "split": "val"
+                }
+            ],
+            "main334": [
+                {
+                    "path": "dataset/shoplifting/main334_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main334_Trim2.mp4",
+                    "split": "test"
+                }
+            ],
+            "main317": [
+                {
+                    "path": "dataset/shoplifting/main317_Trim3.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main317_Trim7.mp4",
+                    "split": "test"
+                }
+            ],
+            "main406": [
+                {
+                    "path": "dataset/shoplifting/main406_Trim4.mp4",
+                    "split": "train"
+                },
+                {
+                    "path": "dataset/shoplifting/main406_Trim2.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main406_Trim.mp4",
+                    "split": "test"
+                }
+            ],
+            "main301": [
+                {
+                    "path": "dataset/shoplifting/main301_Trim.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main301_Trim5.mp4",
+                    "split": "test"
+                }
+            ],
+            "main404": [
+                {
+                    "path": "dataset/shoplifting/main404_Trim4.mp4",
+                    "split": "val"
+                },
+                {
+                    "path": "dataset/shoplifting/main404_Trim2.mp4",
+                    "split": "test"
+                }
+            ]
+        },
+        "missing_feature_cache": [
+            "dataset/normal/main215_Trim3.mp4",
+            "dataset/normal/main147_Trim3.mp4",
+            "dataset/normal/main265_Trim5.mp4",
+            "dataset/normal/main216_Trim3.mp4",
+            "dataset/normal/Normal (29).mp4",
+            "dataset/normal/Normal (13).mp4",
+            "dataset/normal/main202_Trim1.mp4",
+            "dataset/normal/Normal (39).mp4",
+            "dataset/normal/main147_Trim1.mp4",
+            "dataset/normal/main211_Trim8.mp4",
+            "dataset/normal/main146_Trim4.mp4",
+            "dataset/normal/main119_Trim3.mp4",
+            "dataset/normal/Normal (1).mp4",
+            "dataset/normal/main265_Trim6.mp4",
+            "dataset/normal/Normal (25).mp4",
+            "dataset/normal/main147_Trim2.mp4"
+        ],
+        "limitations": [
+            "Source groups inferred from filenames.",
+            "Near-duplicate detection not performed.",
+            "Video labels not manually verified."
+        ]
+    },
+    "compact_manifest.json": {
+        "total_videos": 520,
+        "source_groups": 354,
+        "class_counts": {
+            "test/normal": 25,
+            "test/shoplifting": 25,
+            "train/normal": 210,
+            "train/shoplifting": 210,
+            "val/normal": 25,
+            "val/shoplifting": 25
+        },
+        "missing_files": [],
+        "changed_files": [],
+        "exact_duplicates": {},
+        "conflicting_labels": {},
+        "exact_cross_split_overlap": {},
+        "recording_group_overlap": {},
+        "missing_feature_cache": [],
+        "limitations": [
+            "Source groups inferred from filenames.",
+            "Near-duplicate detection not performed.",
+            "Video labels not manually verified."
+        ]
+    }
+}

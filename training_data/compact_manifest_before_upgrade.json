@@ -1,0 +1,1802 @@
+[
+    {
+        "path": "dataset/normal/main217_Trim2.mp4",
+        "label": 0,
+        "sha256": "33509fde7fd1f8d7ac1516b08b3cf3c0f0692124d28554b0ff7e4088c971132f",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main279_Trim3.mp4",
+        "label": 0,
+        "sha256": "b30b66327ad79e1a6493e78e4d8f2f1e18f48a1c9f65716c8e48d8682df64575",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main193_Trim1.mp4",
+        "label": 0,
+        "sha256": "699aa3d170264fa30da6c0df86e82f6eab7db195975d416a5f510b76def36300",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main214_Trim3.mp4",
+        "label": 0,
+        "sha256": "ee2fc95cc7c705d13578af4ba8dfd3bdbb5f7dacbd7022bf0c77683017f1398e",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main209_Trim1.mp4",
+        "label": 0,
+        "sha256": "9f75c48f755c5ec750098ca49951b1c6522c801f753920353b097fc0401fc7e4",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main262_Trim1.mp4",
+        "label": 0,
+        "sha256": "86274d01fa2823e08eac53de2cc868bf66d44409e8854fe27a5dea5465902396",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main211_Trim7.mp4",
+        "label": 0,
+        "sha256": "ba7aa5bb5bf6a4e01359163958874a4b19b6ad1d6894b1536691c979108983dc",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main190_Trim1.mp4",
+        "label": 0,
+        "sha256": "07c1bd6ed09deaa96f2a8d1c9a20d0ad823d7b089cd1b9af19b7af8a262849c4",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main91_Trim3.mp4",
+        "label": 0,
+        "sha256": "2b777d8a33372744fae706f095014015c020a705a9dab19b147da6b29688abfd",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main196_Trim5.mp4",
+        "label": 0,
+        "sha256": "a160646aa52cee3b6ccef6963661b831e7d927440bc293a71c952cb326593f2f",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main107_Trim4.mp4",
+        "label": 0,
+        "sha256": "fb683fbff9e8b0a25e68aa3403cfbb1e3c1d80406e6d9efa636fa94cb821c599",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main231_Trim1.mp4",
+        "label": 0,
+        "sha256": "fa341d0635f0da00003cf2c3b02a3feedc13bf8edb593c9c0d145c67edf12b42",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main224_Trim2.mp4",
+        "label": 0,
+        "sha256": "6067d8cbb9f6ffdc5642566e5a673ef6fae988c887f703eb0391698fc34b19b4",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main85_Trim3.mp4",
+        "label": 0,
+        "sha256": "ba6e0d06293422f67ff8e4a9809ec22a4de82dbd764951e5cb85f8118a471d26",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main196_Trim7.mp4",
+        "label": 0,
+        "sha256": "3a1d53c52aab0b25cc7666e6ac46fcb7d49dd596ab6c6c5e427db1606a961140",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main194_Trim7.mp4",
+        "label": 0,
+        "sha256": "4b99599f4c94e3d54112d00c7c61fcdf0e357099218cb0e4f80841541a5050dd",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main215_Trim6.mp4",
+        "label": 0,
+        "sha256": "9b87084849812576a00fdec0b56982dcc19189e17e937eda1150f7cfdc37cfb7",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main211_Trim3.mp4",
+        "label": 0,
+        "sha256": "c3a816bc48a6944c6dc6959fc38c165000107040cf4ac7bd48e5bdcc8c044e18",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main265_Trim2.mp4",
+        "label": 0,
+        "sha256": "49b71ba6320032d655c4b57487ea8b88707040527c30435942ed7c4323a649bd",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main164_Trim1.mp4",
+        "label": 0,
+        "sha256": "8ce0c1dc5b8ff2bd643200cfa8627c9be45c974da3af3b1562ad50801c38b759",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main238_Trim2.mp4",
+        "label": 0,
+        "sha256": "bd4184c699edae6524f1d6163ee02b94c2535385d68f6cdde52d8d083527d1d9",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main184_Trim10.mp4",
+        "label": 0,
+        "sha256": "a09a569bea7c72d49cfda3df1b9a5aae4004774589bfa85b2704a2971734cb14",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main185_Trim2.mp4",
+        "label": 0,
+        "sha256": "305ac21b5c1f08cd64e5309208caea11e4ba238c1d264960c6437c996d393332",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main135_Trim2.mp4",
+        "label": 0,
+        "sha256": "5fd768192deb746577231285040741f0b7f23ecb309ee9e61ecb838518ea92dc",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main241_Trim1.mp4",
+        "label": 0,
+        "sha256": "96f6afafbb13f58aa3d2a561d65e6002922f12deec89ab84d4695ce76b1358c4",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main368_Trim2.mp4",
+        "label": 1,
+        "sha256": "2dc40062abcd823465b7070a08aa9b3d9d4c905aebe169c6c9edcc865a3fa3b8",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main336_Trim5.mp4",
+        "label": 1,
+        "sha256": "22137706da39c82651437680870b9688013dcdfb4253a2adaa10691db7b2c8c5",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main336_Trim3.mp4",
+        "label": 1,
+        "sha256": "2e602e4d0e541f213ae5711880b4af83818595feb69999ed9844b013eb45aebb",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (82).mp4",
+        "label": 1,
+        "sha256": "311d0bc2cdcd9598e6e21dd4c68d376a1f5f295553640fc7a3c3c07f70c13c41",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (48).mp4",
+        "label": 1,
+        "sha256": "9a98c39e994101dc0d7699ed0c036536cdaf0aa5f532d60cb15e722491d3f635",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main249_Trim1.mp4",
+        "label": 1,
+        "sha256": "37a0eafabb5613995760ec0079c697ab749d019c36099fbf0b065afeb417cfac",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main340_Trim4.mp4",
+        "label": 1,
+        "sha256": "29d118d22b04ed2478a983b5e20e4c53b5ddf2b435920538ecd5bd2078cc80c8",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main340_Trim6.mp4",
+        "label": 1,
+        "sha256": "a19d54f59648f18689951e0d101877f822e19b16ed0b5798d003bdf3a61b9541",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main187_Trim2.mp4",
+        "label": 1,
+        "sha256": "02abe62fd8094f7816a25f365e5d747f5f7a24e5a78c734b7a36bfc59c47a7fc",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main241_Trim2.mp4",
+        "label": 1,
+        "sha256": "56565e1722084fab3d1ec7651bfb971d943ebd14ef3ef2a74a8ad9e595aa68e5",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main282_Trim4.mp4",
+        "label": 1,
+        "sha256": "f0001e70e0a77c1dfced0486f43f386b398416f918f01556bbb258fae51dc7ae",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main202_Trim4.mp4",
+        "label": 1,
+        "sha256": "e0f488bd908f0dda7cf7c27f0af2a14d9fdad7f9cfcb58c8facfaadb34508c06",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (81).mp4",
+        "label": 1,
+        "sha256": "ac52e49dc36bf12da750c1e67f66e997193ffa0da66060db404ef052f4a4f9e0",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main113_Trim3.mp4",
+        "label": 1,
+        "sha256": "1c35a6b48761ac0deba5ee4edd7a7ce76900111b40a6c6b3c42f55fd27e8168b",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main112_Trim3.mp4",
+        "label": 1,
+        "sha256": "ca0ffbda0b5c845f4542a46f107b0daf239d08224c35987557c88f1bab1a588e",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main99_Trim1.mp4",
+        "label": 1,
+        "sha256": "104ac3fa2d2130eddedc19e46d0b0dee1b34262ca51415e005adde90befa2d3b",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main301_Trim5.mp4",
+        "label": 1,
+        "sha256": "e83a073ac3de02d90bd3403f0fbda410141699e51e6c5acef98345b815f1981f",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main313_Trim4.mp4",
+        "label": 1,
+        "sha256": "6c09b56011f2c1d66fa05a5749d2e94b6e54707686693d0f455f8dcf94658c76",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main107_Trim5.mp4",
+        "label": 1,
+        "sha256": "d7e34f7cda4f3bff68899e60e94e82f596a0b53de52452be77a886806447786a",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main317_Trim7.mp4",
+        "label": 1,
+        "sha256": "bd664e98c3f8e43d0893cc95031abd84879dd85bc06eff2b227da01b5b480154",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (37).mp4",
+        "label": 1,
+        "sha256": "0b197d07b2ad0a7daf4cb30e6ab977cf09d92d2592cf478a2ccbb64ee44bd224",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main320_Trim1.mp4",
+        "label": 1,
+        "sha256": "5579dde84430e0219545b27fa41ee816849a5b07c617fa1fffc3ac758878e01a",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main255_Trim1.mp4",
+        "label": 1,
+        "sha256": "1e23703ad2bb03112e2b0747f5425b881976783277daaa148c16a2b88440ad84",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main101_Trim1.mp4",
+        "label": 1,
+        "sha256": "175ffdbeb0418a026e3b9f8863045bc5d5baf240da8da3a61fc8d6b5829b9c9a",
+        "split": "test"
+    },
+    {
+        "path": "dataset/shoplifting/main196_Trim8.mp4",
+        "label": 1,
+        "sha256": "fd9eed790fc35a1d255d13959dd62e2a17b924015c822bba8578509989eb88e4",
+        "split": "test"
+    },
+    {
+        "path": "dataset/normal/main212_Trim1.mp4",
+        "label": 0,
+        "sha256": "f606e970b8251163d4a162798ff415b99c7bc89bd4d7b43f57ca250f4c85d010",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/Normal (31).mp4",
+        "label": 0,
+        "sha256": "6f1065551a84cb11666942501d3d3ea3a0a11a3fe4d7a85fa23e6bacfbd0c4f2",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main210_Trim6.mp4",
+        "label": 0,
+        "sha256": "3e7e5540795f354003e499f78dec1ede180e57b0d8ee842c13cc8faabbe883f9",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/Normal (79).mp4",
+        "label": 0,
+        "sha256": "dcf3cceb55c0069afe063c8ef020cfab7f7609992ff792dc6ffb7c19054f0a17",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main206_Trim1.mp4",
+        "label": 0,
+        "sha256": "034f03ad8dd42f48f6fa7c5fc115aaa5eae5b46f28d5b722f71b8b137ba954ea",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main216_Trim5.mp4",
+        "label": 0,
+        "sha256": "c231f42fd17226e12f0a67ac7dbf1ef1c34ef62173da6c01a7e15061cc90a037",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/Normal (81).mp4",
+        "label": 0,
+        "sha256": "83c2b802f38e398ff405698018a79693b53762da36a13d92f430e80b21749c9c",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main150_Trim1.mp4",
+        "label": 0,
+        "sha256": "3716fa766754ac5c2c77923d7e046cc4159847d59eddb55c5c2eaf0f7ab13a9e",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main145_Trim4.mp4",
+        "label": 0,
+        "sha256": "9711ce5d69219f36caad1c9ac61882070113a66a7b86b882bc4dcdb3cfae2bc8",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main167_Trim1.mp4",
+        "label": 0,
+        "sha256": "2fab9080481fa8be080b123a35647162a300e42fcfb54a018942f7f304d9e584",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main210_Trim5.mp4",
+        "label": 0,
+        "sha256": "a9222720c891a08ad1698ec6e2e01d836a950fd61de40cb40c6aa983b4dc4854",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main146_Trim1.mp4",
+        "label": 0,
+        "sha256": "f85865d7c243427a2339ce2ac48bbf39307f5dd238227b913e546fa7c27025dc",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/Normal (26).mp4",
+        "label": 0,
+        "sha256": "58815322391be2dec753a410b6e119882b6f778ac163d1f8c1b601096e4ffebe",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/Normal (27).mp4",
+        "label": 0,
+        "sha256": "07d5dedec8b1a391627acaae5af71a7eb4fd6f896164aa6b1ac856b45e0f0f7c",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main103_Trim1.mp4",
+        "label": 0,
+        "sha256": "f643b3ed60559db3b1909cc91ba1a7dacf4501ef3b9bc8ec0fd4f594fe952336",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main225_Trim1.mp4",
+        "label": 0,
+        "sha256": "acfadd0d9aede651c26d05ed2eaeaf39f3d267a55ccc94404db99da88c8460fa",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/Normal (70).mp4",
+        "label": 0,
+        "sha256": "33bff8bd051e0f51ea9946dd8b7686d526ecc685a3f411abea3232e8c1bd55f0",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main131_Trim6.mp4",
+        "label": 0,
+        "sha256": "e517c57692518cb6b12b65df046595f728e9b9b08d3714eac10dd62269f2d8c5",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main183_Trim4.mp4",
+        "label": 0,
+        "sha256": "d4d56450f84de9352ea2e4c3e21639deffe5d636cf029e3b87379beae97b5d39",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main96_Trim1.mp4",
+        "label": 0,
+        "sha256": "cceb567deb82776d141374d7e80b1de0ac856ef6cd99e3f0219cef995d41ab5d",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main166_Trim1.mp4",
+        "label": 0,
+        "sha256": "9f162e44a7463987bad4dfa71aa441ac9c97e5f9ab7dde06ae257afb90923e7a",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/Normal (66).mp4",
+        "label": 0,
+        "sha256": "8b05deb6a04a47a4ed77a210cc8ce9db266c20a4fe08727e2aca65ff0a660ce0",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main162_Trim2.mp4",
+        "label": 0,
+        "sha256": "1d07d617bf8a92567212bead32303c91114d1a3ba3363d7136c9a6941c3d02d3",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main195_Trim6.mp4",
+        "label": 0,
+        "sha256": "e4da0737717e52a26eb27e6f520d5ce616e9a52bfeacbf6b36441784c9442878",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main183_Trim8.mp4",
+        "label": 0,
+        "sha256": "14b84667acd97e2731fd464f0449a7a2e4b763f0f855e6d74c4ebb5e16167ba3",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main407_Trim6.mp4",
+        "label": 1,
+        "sha256": "870e001f8bc59c31b28e3faa19c2a95494fb4c134bbde5f22f4c6bfe9d4c3a1d",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main235_Trim1.mp4",
+        "label": 1,
+        "sha256": "6edf886cb7131296f6a57dee511732e1f79819c28540c4d653963966630968f5",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (36).mp4",
+        "label": 1,
+        "sha256": "e68fb5d1004044f7f0450670e46b55534da4f8314fe2a11b18501f87d0824b5b",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main377_Trim6.mp4",
+        "label": 1,
+        "sha256": "0a607c7db8eb6a56ca735c6dfff441bbd9c48d9103484767e1191562e4afdf16",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main220_Trim6.mp4",
+        "label": 1,
+        "sha256": "f2bc1848e8853b171a1dee757ddc6c1bd062b9f475bf808da95a8ec72ad86f4c",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main156_Trim2.mp4",
+        "label": 1,
+        "sha256": "964bc421c95f053969662a5f129c1c6808abf9a8ee1f4d6212f127ec5f6e473a",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (33).mp4",
+        "label": 1,
+        "sha256": "276a2e8efdbafc8ea7f843c69416ab710bad5e81c47571b98fee05a6e6e506a3",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main324_Trim1.mp4",
+        "label": 1,
+        "sha256": "f78538cae713b96a1b798b493cb7d401f9fadb5af312a07626326e0720efa342",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (5).mp4",
+        "label": 1,
+        "sha256": "acb6645121f76fcf9f7a17d7c39097bede70a8bc40a2148bd51613506038be1e",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (19).mp4",
+        "label": 1,
+        "sha256": "f134cc44afc044705dfba39dda1b3efe8b632d95ad0a8af7c553483cd1909bb5",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main366_Trim3.mp4",
+        "label": 1,
+        "sha256": "fc7b13a8ddb436490c0ba9a793ad41ef65d31ddaa89f153da4f825697b2bda86",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main339_Trim3.mp4",
+        "label": 1,
+        "sha256": "216edf7f623c2549e18d227c85c1686594a2cde4725a022ef352e6db999c597d",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main295_Trim3.mp4",
+        "label": 1,
+        "sha256": "77a79b7ef8035fe9890a6b69a00f9f950c36f7fbc6b32b1a7f84542861e9fbe3",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main115_Trim2.mp4",
+        "label": 1,
+        "sha256": "d1700a431c0a30594d9c2e50c0093d2610614962ba82b96a5675adf4ec1fce2d",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (35).mp4",
+        "label": 1,
+        "sha256": "eceaa692060d66311ad66df3d9705bfa6f4b1e6e436ae4815eb82aa8ba3a7a36",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main292_Trim1.mp4",
+        "label": 1,
+        "sha256": "00df1628f5895c0747f140e75c6059bebf972265e55373dfec58c683e053c442",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main370_Trim5.mp4",
+        "label": 1,
+        "sha256": "71b9a45fca83aac186a1a3e8a290e04dcd5b4826b52d18e509fb442e14fddef1",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (20).mp4",
+        "label": 1,
+        "sha256": "0b139d0a3d6c0c9c99b4ad5e24d916f202d64fa3cced0f9a351775aecd29e063",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main100_Trim3.mp4",
+        "label": 1,
+        "sha256": "a65167026f1fa1213bad01ea49b9fdfb328fc80a9b03e8d7d31cbd3d2fa35e93",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main148_Trim2.mp4",
+        "label": 1,
+        "sha256": "a272d09c210e0a698a37489f97a377f156590a47a941fc1c3e4eb1217ae4d074",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main239_Trim1.mp4",
+        "label": 1,
+        "sha256": "65f94d0c6cbc1cd868cab03947eb59b31fb7269081dc2b44e896fd87ed015e4b",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main132_Trim3.mp4",
+        "label": 1,
+        "sha256": "6ec11d4d26a544dfa0314a30037c69802bb0cd0f6ee7164f5ad3db893071365e",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main411_Trim1.mp4",
+        "label": 1,
+        "sha256": "f21a495555a6238862c3d2740a2cd46b6a87e7e6fab32ed11ba8e61573ad8441",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (68).mp4",
+        "label": 1,
+        "sha256": "8f10fc2c1bf234f7eec5e62138642fc41b27e05abad72b008c7a6b89ed25d35a",
+        "split": "val"
+    },
+    {
+        "path": "dataset/shoplifting/main308_Trim4.mp4",
+        "label": 1,
+        "sha256": "52f7873dedd2a64f75aee20e8effd9d18e8d771ba37305cb49766ca01fafbd8a",
+        "split": "val"
+    },
+    {
+        "path": "dataset/normal/main118_Trim1.mp4",
+        "label": 0,
+        "sha256": "51afcd39a3b9a34a80905a2e5aaf50ca6fce610372aa131c94d4ad027786ed77",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (69).mp4",
+        "label": 0,
+        "sha256": "8305290a86d32ea4664d395e85a00ab3521c30b30be9547680404f2281f9c6e8",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (4).mp4",
+        "label": 0,
+        "sha256": "c8844ce5fcf09156549f45e8451999fd2b485e186b3bf9480fa38ed74450d2e3",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main75_Trim1.mp4",
+        "label": 0,
+        "sha256": "5381e414c91db1c1a2a58e5df2507ea2dff9ac7b724bfe7fd8d02e03172fc1c3",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main208_Trim5.mp4",
+        "label": 0,
+        "sha256": "841720b4e4b5c22cabd6f42234083ef532c78fbd8400f11d88191ebe34d572b6",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main205_Trim1.mp4",
+        "label": 0,
+        "sha256": "16ca3d23713f40e4e57988f82738c741cea9c6b3b7d129aab4802b76a2bc9b42",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main284_Trim7.mp4",
+        "label": 0,
+        "sha256": "21c532bea481b5a71cb5ac45c340b49865410cbc97ea2a8eee3247d2a6a6edba",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main191_Trim5.mp4",
+        "label": 0,
+        "sha256": "c6f98d8f0f475169fe52e3d712df66c67aeb9631b3555f876423a88d204a9a84",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main169_Trim2.mp4",
+        "label": 0,
+        "sha256": "8fed944d0b2770e9d92a4006a479c0f1aad90543be8f32f165f53b96eb2c1c8a",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (46).mp4",
+        "label": 0,
+        "sha256": "7077724422aa18e5ce83a50e01af5335774217f10a4c4aae0c66097f4c3acad4",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main111_Trim4.mp4",
+        "label": 0,
+        "sha256": "68012f5ef96c894badbb65837ca0665d3aa8128eaed718aca791e23bc419de06",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (60).mp4",
+        "label": 0,
+        "sha256": "38c2e8e9e6e2d73d2a01938a9cdab74cc2257e61f5874b3fafcbde0d557df635",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (7).mp4",
+        "label": 0,
+        "sha256": "b1d537d46732139b14e464a9b303f70aa9d51958574d4dfeaa78388370db8234",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main123_Trim3.mp4",
+        "label": 0,
+        "sha256": "72aae9c56084937401d0373fb1bcc11e9f6c6c2a518ce91735b1aa030696e256",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main208_Trim7.mp4",
+        "label": 0,
+        "sha256": "fff6deec4febecc3ba22b81406627b7b481460bacf1927247208ad5869ca13b9",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main186_Trim2.mp4",
+        "label": 0,
+        "sha256": "c2a3526bc294fa2fb683b890dbd658d920313e9a2e7e835cf34b52556fcafeea",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main119_Trim4.mp4",
+        "label": 0,
+        "sha256": "d5a18d3dbf608aa77894e67fe31e42558b4216ca24d618116cd984b67d4dbc25",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (77).mp4",
+        "label": 0,
+        "sha256": "796e7fe1ff54fb19caacf6e7147c1a7d49cf025c4d609a63f944e033955d43f1",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (62).mp4",
+        "label": 0,
+        "sha256": "60106320b7b935cfc99cf9f0967175efef3d56e3f4210cc1a191fd8dfb937626",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main207_Trim2.mp4",
+        "label": 0,
+        "sha256": "55d86aedd24933b45338c1df67cf6e8f372b15a6af377f217b56bd889ca385e5",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main258_Trim5.mp4",
+        "label": 0,
+        "sha256": "35331adfb4717ef0d149fa68fd24053ee947b5263d2c88f9b9b6bc0b808e245d",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (80).mp4",
+        "label": 0,
+        "sha256": "0b8e8ea2660174bd585590648afea292461a2d4b8a05397eefbd699d824ad69d",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main245_Trim1.mp4",
+        "label": 0,
+        "sha256": "4b921d262d91f28ea9dce5e0e4130cc68199ac8114c5cc282218ec0628084b5c",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (71).mp4",
+        "label": 0,
+        "sha256": "2ae89dba27a0e6fe4c3bbe7875c988aa969abfbc6dde1aea61b5780de74dc1d8",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (75).mp4",
+        "label": 0,
+        "sha256": "fe0052038a47f67d12c1f43c8fd794408708a15782f870c9133a1241cc075578",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main143_Trim1.mp4",
+        "label": 0,
+        "sha256": "277deca0df33578d97d4b5b7b4551eb11ef8bd2ad4df3988f2258cc505c5370d",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main186_Trim5.mp4",
+        "label": 0,
+        "sha256": "35fe11e3c3895baa4f05a8ededa7df4ac72513516b21a10c42553b86538731eb",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main83_Trim2.mp4",
+        "label": 0,
+        "sha256": "f2497554fc13536acd099081659b4fc5f90a556b2087365aadae05520c20481f",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (55).mp4",
+        "label": 0,
+        "sha256": "59ad527d54207857bd184b0df651f83ad6ff61ad7fda49bdf5dee00def891d87",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main283_Trim7.mp4",
+        "label": 0,
+        "sha256": "b75401f50b80ac286a55c30ce516c5ccaa5fa663e98e3e8eefa2ed235661d0a6",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main192_Trim1.mp4",
+        "label": 0,
+        "sha256": "d37180309ffbc3f8c187ed0d3bddc35c241497685f5f3517755139266959110a",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main179_Trim2.mp4",
+        "label": 0,
+        "sha256": "04c43c75646e7495a1a965f45c47dd0b1da33eca7045a0002579f78d12eef422",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main138_Trim2.mp4",
+        "label": 0,
+        "sha256": "ede68a5cffc037210eb66f164c88c5501b61d29ea18f75a98f60193af8f8f3c9",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main127_Trim1.mp4",
+        "label": 0,
+        "sha256": "bbff9986576d91b2f1feab56dcd847e85d1a5134e1ba76c79d012c1bba0e17d1",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (18).mp4",
+        "label": 0,
+        "sha256": "2818483cb9a3cc3ff158c07f78de8bdccc64dc14932b23ff581ce671035d5e4c",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main222_Trim3.mp4",
+        "label": 0,
+        "sha256": "e6f87ed1a1893c01761aa21ec260a8cc2dfd04b88dad87054dbba160147b6698",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main155_Trim1.mp4",
+        "label": 0,
+        "sha256": "fecaac687045922a8a3c6f303e12d138c6400cd60650522e896f6fc991a426dc",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (88).mp4",
+        "label": 0,
+        "sha256": "7b462ac8fa454931b8f51d09db45e1f80be81384ca8f9ec3a35402a3673e5bf1",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (37).mp4",
+        "label": 0,
+        "sha256": "24a0dece179ad4337a501739a5070b39137720ece9d49922a419e28084cfba22",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (49).mp4",
+        "label": 0,
+        "sha256": "f8cda07fb42e657ba82acfeb0db5ee887226432a1b0eab675d9fbe1d6fd50f00",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main177_Trim1.mp4",
+        "label": 0,
+        "sha256": "cf54e1240fb356fcc3ae0aa98a94bdcb23d88b74ff9100753d74ec4cddf7c36b",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main188_Trim5.mp4",
+        "label": 0,
+        "sha256": "5bce1db0e61d870d1da9eb42eacbfbafca46af61b69f5599420f8f69c4988d4e",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main199_Trim3.mp4",
+        "label": 0,
+        "sha256": "162735c972d20d26f4ed0697d21436e75658a29ac3ab1f3267e2ec490395ce8c",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main76_Trim1.mp4",
+        "label": 0,
+        "sha256": "57d0d8377982adcf1dc88e6b1d1fe08bcedca46079b79896d57a97e6b0515f0b",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main234_Trim1.mp4",
+        "label": 0,
+        "sha256": "542f362aaa4115c0bd73f3ab47d73e30e2c6298366ed6bf387c1e65d6ad28272",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (14).mp4",
+        "label": 0,
+        "sha256": "ded3f218087a36215535a65ecbf7637149098f61a9c8b39269209bce1cae861f",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main139_Trim1.mp4",
+        "label": 0,
+        "sha256": "7e2f03058b892d11a010373b5723f3dd907597a48434d79b625f0c9dc3a98c97",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (84).mp4",
+        "label": 0,
+        "sha256": "1b59d35310c8d567991ada193f6ddeddb53eaa59c831414f0921c578439b9e27",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (58).mp4",
+        "label": 0,
+        "sha256": "ba017ae94a44bb2a96cafa4049920d627a1677d030fbebf30fd3a4fdcb8861bb",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (89).mp4",
+        "label": 0,
+        "sha256": "7776760bccc3faf67a678c36f9d4eac45aedbc0e46aba6d99b9f5507bcdf62c1",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (47).mp4",
+        "label": 0,
+        "sha256": "a637d83bf1aeb24bc8d9a524ae71c16dbf6d5ea1d97cb618e542e86565abcf8e",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main271_Trim1.mp4",
+        "label": 0,
+        "sha256": "d6fbb0c618b4adf3205ec9be34d72c2fc63ddbb96e746e8abb8426ef9627656c",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (53).mp4",
+        "label": 0,
+        "sha256": "17441c6fac69203f9706d7783b5caba90a5ca57131545dc07ed50b30ef1cdfbf",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main143_Trim2.mp4",
+        "label": 0,
+        "sha256": "73b3ea34b52575e21aa183c2bdc2cba77e4b97f7ede65130d1727f17d22935f2",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main226_Trim2.mp4",
+        "label": 0,
+        "sha256": "db8d3b41d73907918d455c159959f7c1c59bba7fa32dd836f4f7d01b7e8bbaae",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main170_Trim4.mp4",
+        "label": 0,
+        "sha256": "69bdc713b8f53a7b285c9c1ca01752363f74c1369860cc170fcf59c10ca1da49",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (33).mp4",
+        "label": 0,
+        "sha256": "7e7c39a05d3eaf158dc07c8aa2bf7f2c64d64cbdb839aab1235aed39aa83c6f1",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main172_Trim2.mp4",
+        "label": 0,
+        "sha256": "61582110666153b44f17baf0aa0715685fa39945efa3fd25abe707698608c3e5",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (17).mp4",
+        "label": 0,
+        "sha256": "51a1b475d67fa2e6df544aecf212d9937fb44ef8f01705396f1c1396764261bb",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main276_Trim1.mp4",
+        "label": 0,
+        "sha256": "21ef33455c34e43d7822873bb2cc40bb13ce99a012aac663afacb664f42d5359",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main106_Trim3.mp4",
+        "label": 0,
+        "sha256": "23e3ce291e9584203540f3c9d7e03c274f5695afe5c24ac766daa612805c27f4",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (22).mp4",
+        "label": 0,
+        "sha256": "71f42ba95e19589e152e5a74ca49ac13e4b2917fa0780254fec55b518e135129",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main246_Trim1.mp4",
+        "label": 0,
+        "sha256": "bc8323ed40f3b520ad059e0db7be3a1797b820d6ebef1222278446b735840091",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main172_Trim1.mp4",
+        "label": 0,
+        "sha256": "ac8c71217e524f22c61edc1c72563bfb738893eb0eaccc82538ef35a062a37c0",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main168_Trim1.mp4",
+        "label": 0,
+        "sha256": "125743e5c6159ba6c7545a2b361d00fbc3b57d1d3c61a5dbd2cd2c1b8b5cf82e",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main286_Trim9.mp4",
+        "label": 0,
+        "sha256": "80fe1c8b1f21b18e22970f72ff3cac5f1f02ee6b91359b68e9d839bdfd7f02e3",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (6).mp4",
+        "label": 0,
+        "sha256": "071ee3cd96d084e6d40663ba3be3e5c247ae8da96d567551020cb203a21c3c37",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main153_Trim3.mp4",
+        "label": 0,
+        "sha256": "dcdae71bcb5daeb49e495f2ccd7e37a3caf25025b8110364ff63dd6a66288373",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main200_Trim3.mp4",
+        "label": 0,
+        "sha256": "bb3956c30730749e8374bad1a590c13758d1e16b37059d74209c42b8b0cbc80f",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (83).mp4",
+        "label": 0,
+        "sha256": "08bc8ca8f8650bf0d636a3cb8ded453210ba53f288011f56951fae78123e9960",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main203_Trim9.mp4",
+        "label": 0,
+        "sha256": "2e2dd2893a7c4fb0f928356591ca5af5325e474ec83d611712f39f4dcbf3fb3c",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main213_Trim1.mp4",
+        "label": 0,
+        "sha256": "4bd67b13231ef07a4f02ce364c5ab63c5a6245b6b2e2649c9418a188b5eb2065",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (48).mp4",
+        "label": 0,
+        "sha256": "079b58c468217e734384915ee5b243e531973ede257d99422729769b9679947e",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main186_Trim1.mp4",
+        "label": 0,
+        "sha256": "98da8ed887f7869af6c7b0550c9ef1b1ccdf763880bcd6bc3f220c3146c50247",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (3).mp4",
+        "label": 0,
+        "sha256": "61b1ffa6a2bc1612c847b3a782ec567c7eac8d82a399bbf6ee0389ab50c47dff",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main189_Trim5.mp4",
+        "label": 0,
+        "sha256": "aaaaf1bf350cf59e97ca7a6726f7c54578372b2cd725d98ac24c46320d7cbf27",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (35).mp4",
+        "label": 0,
+        "sha256": "f474e0041921422d33f65960cef023334e931548ee5a493b96fa6ce53b0dfa59",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main204_Trim2.mp4",
+        "label": 0,
+        "sha256": "518ce7b5f15061706301b98d6657630835b37a62a6a64a7b8fec95e90fce2067",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (43).mp4",
+        "label": 0,
+        "sha256": "59a34e5b621e20e09c1e34275c4bcb370b26ea1480d3f52ed4aa64f6fd4d1ad2",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (5).mp4",
+        "label": 0,
+        "sha256": "0a9a677c9c1862ac0e1d32adca751e22a3f888f542302818ca2f6d9f80ae7817",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (9).mp4",
+        "label": 0,
+        "sha256": "3c22b9b1692738948f7f58c737ff3674af6c83d1320ba1d887f7d32a8d135b2b",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main165_Trim2.mp4",
+        "label": 0,
+        "sha256": "0375e0116ffe0d5c6d0d58a24bae5fe9d74c096a1490103ede09b536f277df39",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main77_Trim1.mp4",
+        "label": 0,
+        "sha256": "8930f9ce3f1bffacf8799c19dfb9f9817bb6ae14a90527f8273e1193b34b94bb",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main76_Trim2.mp4",
+        "label": 0,
+        "sha256": "ed927058b91e32fece33682fdf9232d3b6709a881f5dbcdec20dc7d08601a68f",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main200_Trim2.mp4",
+        "label": 0,
+        "sha256": "0b9eac5252c9554a27d268a1461106d749f5ab3d8397bbb16e1eee6d89981d48",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (32).mp4",
+        "label": 0,
+        "sha256": "2cf0c39f48b4ac888ea5b1665fef5b13b6308dc3906dcdba8e43375e2e2ada13",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (24).mp4",
+        "label": 0,
+        "sha256": "d26f07d724520bad19b05cdc0a10b2842fd911c102be30327243362102738b4f",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main191_Trim4.mp4",
+        "label": 0,
+        "sha256": "5e1c9ab52e15af7dd4b944cc8e6e66b9a6a22a6e5a3598ed8020df82d70cff0e",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (78).mp4",
+        "label": 0,
+        "sha256": "bb3e6f0e1b28288afb887f8c9fadecbc8d5fbf2cc89ccb92667b6bb8d7aab771",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (40).mp4",
+        "label": 0,
+        "sha256": "50c2daae128479754a8f06c2a7777793d2d618b64457f7dda8687db77f1c2bdb",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main170_Trim3.mp4",
+        "label": 0,
+        "sha256": "4fc273041272834120109ed1949866a59c444173671dc17c0d04ba8b96740591",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main246_Trim2.mp4",
+        "label": 0,
+        "sha256": "d8c5fc0f6ba4505907ef3f2934fab8f711f9978f3a8824091ba61946d365eced",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main204_Trim3.mp4",
+        "label": 0,
+        "sha256": "c2bc83f50481c07a1730283ae374f8fc273e4c3c7570b41ce093e4db2174d6f1",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main165_Trim1.mp4",
+        "label": 0,
+        "sha256": "d5ef658bc6e800f80c03405300df8211df0e293ace6661b2af15b1c3989051f6",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (44).mp4",
+        "label": 0,
+        "sha256": "a0f52f11527a9a0bf019ddea52ed675e68ddc07934a518aefa155820685fafa7",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main119_Trim2.mp4",
+        "label": 0,
+        "sha256": "fc9151e8fbc29d0a0b86ef5f08c00581d009426f5b481fabb84b75459a339f09",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main257_Trim2.mp4",
+        "label": 0,
+        "sha256": "8ec9964bdc0f5595e09a92becedd51c7e6724ac568da361c11581307d16d6c19",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main223_Trim1.mp4",
+        "label": 0,
+        "sha256": "ec7579a763d2191260921593b2579dc0b089e5867791da88042e445302627993",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/Normal (19).mp4",
+        "label": 0,
+        "sha256": "e4cafd0ef81780fc808243a789ca874b29c7764bd39e4934cae05425ba7e0c77",
+        "split": "train"
+    },
+    {
+        "path": "dataset/normal/main273_Trim2.mp4",
+        "label": 0,
+        "sha256": "ab2a8d796595380cb9887751e712e0aa7da27ffacdec47c26b6aaffee920bc88",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (65).mp4",
+        "label": 1,
+        "sha256": "b1f56f9412b487bb7c46c226463ab78c3b168d49c68197fd0f11d5fbc6a83c31",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main388_Trim7.mp4",
+        "label": 1,
+        "sha256": "4acb47520eca5305578817a7ecb737c204eec0b4b7d1034ad7c2d64ec4a5fa0a",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main311_Trim2.mp4",
+        "label": 1,
+        "sha256": "2db4cae129d4711bcc0f6fe0b974aae378c551bc210df9e50d2dec7f1b605303",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (90).mp4",
+        "label": 1,
+        "sha256": "fc89d009d9299a9afefbe062bc3612711783ad2aa3435e2fa1a52c1d5b224959",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main342_Trim2.mp4",
+        "label": 1,
+        "sha256": "2de5c77c0b12ad672b72e75300edf4058d55a6ac6401ed3b941fcffc15b172c1",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main269_Trim2.mp4",
+        "label": 1,
+        "sha256": "d71bdab962bcf5d53e3e5dbe8c78ee8bce289f7d4196818b25b5effd2c4e22b2",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main367_Trim3.mp4",
+        "label": 1,
+        "sha256": "56ca1d0c1e224481fa566e41cfb878ad1747233a0bf12e69c17b8749bf4932e1",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main111_Trim6.mp4",
+        "label": 1,
+        "sha256": "c99314287c65533194ce828cae8f30a9ee2ff67ed4882deff1743e8402a2c00b",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main280_Trim1.mp4",
+        "label": 1,
+        "sha256": "3157c41c60f3d86d31f49d815ff451979f6c2416be906ec3286b0d59df8de2d2",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (27).mp4",
+        "label": 1,
+        "sha256": "3af961bef5060167f4e66a47f4ccc5c38bd4380c5b88cfda70a7801186d978b7",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main247_Trim1.mp4",
+        "label": 1,
+        "sha256": "80dbd4248765d168cfe9942bdff0697852789e7c6f1ead4f9bd518b108de3768",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main74_Trim1.mp4",
+        "label": 1,
+        "sha256": "972b011368d43183e5808443e9cfb38916998c1e30fc004d39c3679baa1343ad",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main287_Trim3.mp4",
+        "label": 1,
+        "sha256": "13096a76dc8f6c721d7b4c139988ea63d368798a77e0da42cb8b9c2d73106d89",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (57).mp4",
+        "label": 1,
+        "sha256": "0fad500838e47447ddbc76af308f0596055ad7d5b23849c5af0dbf3af35fcbf7",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (84).mp4",
+        "label": 1,
+        "sha256": "a3d6e6e97873c9519c572eea70e8c7c8b212a29d4ebe4371fa1f793c7203acd0",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main321_Trim2.mp4",
+        "label": 1,
+        "sha256": "8e9097a644047b64984516533d4b6643a487c1de563781ff98f8b4a53a53f31e",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main219_Trim5.mp4",
+        "label": 1,
+        "sha256": "a514d8329a06d2b67cb304b7896e15d387911ee1b6b93115a25b7ebdd332240d",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main375_Trim1.mp4",
+        "label": 1,
+        "sha256": "24d91a1b5e3b9d2709caa7bbd4466b10d67f51b559346ff5934fccc48679b858",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main223_Trim3.mp4",
+        "label": 1,
+        "sha256": "a298a65bacceefdde4c445b90182d78bfa1856c8fb763a511646563fdd9500dc",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main88_Trim2.mp4",
+        "label": 1,
+        "sha256": "af4a5f142c81467a7b17e192df66e257b3bb56149495dcebda55903b5a86e72a",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (6).mp4",
+        "label": 1,
+        "sha256": "75d20c965711f501186057152d8ffbdf37fb8f1c31dad93806c52765d516f2ad",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main83_Trim1.mp4",
+        "label": 1,
+        "sha256": "a0b90924f0d94d336f90f4d9bf71567f10d795d3b6698f531d763954a2882c22",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main258_Trim2.mp4",
+        "label": 1,
+        "sha256": "0845beed5754b5bcb6bd2a1d3a30137d4a91962607431008b850c508e28f5481",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main357_Trim3.mp4",
+        "label": 1,
+        "sha256": "0eaa889b83d1380eba0d5a78421caab78f0ceb34e41b8deb8df884f0737d0833",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main245_Trim2.mp4",
+        "label": 1,
+        "sha256": "8db294fab90b649e83f9ac3c267bb0ee29591779ac5ae86c54e0e878752208fd",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main338_Trim3.mp4",
+        "label": 1,
+        "sha256": "358f9965f6f0ce6607c3d9e82263cd33882468873ad1d6c989c14d8dc187d407",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main316_Trim7.mp4",
+        "label": 1,
+        "sha256": "d12ba7e4f9fa72465f8975bc56a8e900d65b0ecb52ec8ac1f91da8a9ea6bf964",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main257_Trim1.mp4",
+        "label": 1,
+        "sha256": "b113f7b97369463556c81a86fa3596fc58cacb225f7e5e019decb35674d482c3",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main345_Trim5.mp4",
+        "label": 1,
+        "sha256": "7e449c0ad2742771d2caf4d8a29beaa7c096ad6cdebb49bec7e4a343e4b08247",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main203_Trim6.mp4",
+        "label": 1,
+        "sha256": "4d92694979020a19fbd0e5149fa2ee050f1e283ab72b83ff02616a626b0b2911",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main80_Trim1.mp4",
+        "label": 1,
+        "sha256": "2230f13deca00c8e43bd7366588c186b4e759e0773a3440cb74b0b7328b270cb",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main177_Trim2.mp4",
+        "label": 1,
+        "sha256": "959101f7a023f8f90aa51a677630c5064c3dfe73af3a336b511d3df76b8b62d9",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main199_Trim4.mp4",
+        "label": 1,
+        "sha256": "7bd7d1d3376299a7da60e040c7ca8f06dc532b3cbe6426acf4dc1ff237da5387",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main137_Trim1.mp4",
+        "label": 1,
+        "sha256": "e6511d8d4b1c6b899eed5fd41ccbc8a6c6b7bd468dbc274dae0cb5bd8fe00276",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main125_Trim1.mp4",
+        "label": 1,
+        "sha256": "21ef32867190f9c12672f06ebfa03f44c08d9ff6ff72a4952e5b7dc8bd1c013e",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main294_Trim1.mp4",
+        "label": 1,
+        "sha256": "064ef82886ac6f03bf9242148a5354be2e3bf093eb68fcf33a8c6d90e581e990",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main406_Trim4.mp4",
+        "label": 1,
+        "sha256": "44449abc6ae63bd30f9e57c40896a609533000ff3251f53ee698ae5e0ce97a62",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main252_Trim1.mp4",
+        "label": 1,
+        "sha256": "34e9b4e6711354a75d52991c8cd628223b30b25b823c09156be7f975c6de3a8e",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main412_Trim1.mp4",
+        "label": 1,
+        "sha256": "196423adae664f9b63c3c573edf903d3b8f10eb9c0e8b35ae7d73404405e80fb",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main260_Trim1.mp4",
+        "label": 1,
+        "sha256": "d1d482226d18ebf47cfd5d23dfb5a392c75b426aa2a3d71f4d299270681a471c",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main297_Trim2.mp4",
+        "label": 1,
+        "sha256": "889341aec92d1efe9a318eaca30f89c13c797534f1d5c365db9f0763ec9b3127",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main203_Trim8.mp4",
+        "label": 1,
+        "sha256": "6109d29ff2b6f2d7d13a3dd60858ce9e70eda725147af058c47482367e07116c",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (87).mp4",
+        "label": 1,
+        "sha256": "8ade2484750e631b500e39dcbfe61c591cf00cbd64688edc73bbea4cee0584af",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main230_Trim1.mp4",
+        "label": 1,
+        "sha256": "14508d7df3d992c78394266b754aaa38246169781f6fc80c655bcf775efdbe2b",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (40).mp4",
+        "label": 1,
+        "sha256": "29921b5ae54789ad2880a3ce527632ae27827f89f98521d95b24020ffa0c8c3a",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main357_Trim5.mp4",
+        "label": 1,
+        "sha256": "9e35031a39159b3da1a41a018958a89f864e0846c650ee51cf3c5162a23727cc",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main155_Trim2.mp4",
+        "label": 1,
+        "sha256": "e11a01c5f2547dcf02b30c0f3c68b13e696ef212a29e28040d284c5d96c89c89",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main284_Trim8.mp4",
+        "label": 1,
+        "sha256": "fd20c6f3c744313eecbf045a36a35016b7a67348b82bf7df726a47017e55ca18",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (38).mp4",
+        "label": 1,
+        "sha256": "c431d03bcf6f7a4a2be030bc76c49ff9d7d94124185d6e5436e236881d436fa6",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main283_Trim3.mp4",
+        "label": 1,
+        "sha256": "c1782e3194635faf316f66fbad30a0b6e09e48790f9213f736ba20e14b15814a",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main288_Trim2.mp4",
+        "label": 1,
+        "sha256": "1d1fcee642502ad0d316833b6ba6794abf8125de72de46fa7fa8557bf90aab26",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main278_Trim2.mp4",
+        "label": 1,
+        "sha256": "2b83495fe8281ec33aaa1e0d88dcb9de849ff50e63bafb704598c211e694154a",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main268_Trim2.mp4",
+        "label": 1,
+        "sha256": "2d6d793b97fdf291516cb92c6a40a60ba6fd33a9f54499004c758c2e1e0af9f3",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main176_Trim1.mp4",
+        "label": 1,
+        "sha256": "abad025c74c30330a294264e0440e0db06a59a1332ddf3db837c799651332275",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (55).mp4",
+        "label": 1,
+        "sha256": "10b9b5bd69440bbf61a63a7a03c2ae8a447c3a27a13c42b764f7b398b1ffe79b",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (92).mp4",
+        "label": 1,
+        "sha256": "c5a35cbf7637063c8e4cfa08dd5d124a0fc614e1ff3300cd69172fa54b5d36b3",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main240_Trim4.mp4",
+        "label": 1,
+        "sha256": "39919fc809c82325e82555dd03370b0791380a868cd171b4258f73ddcc90a661",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (45).mp4",
+        "label": 1,
+        "sha256": "2d5692a9e2490779fd8e997f1a419cc96c8d69aad5926c98131d01abe61dbf3e",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main296_Trim7.mp4",
+        "label": 1,
+        "sha256": "2520cfc9e093ff9af2e424e84c0b038870db7dd5060f92c6f26eaead7e7e7b5f",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (14).mp4",
+        "label": 1,
+        "sha256": "68b545bce7032188a8cd42ba79fed07d8b585fe26ea5cd2c704cf77b05c04878",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main173_Trim1.mp4",
+        "label": 1,
+        "sha256": "5a0cd891f9620a697d99e3e2ef448a302deebb734dda0fbb32fa9388adfcaedd",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (41).mp4",
+        "label": 1,
+        "sha256": "5691709cb6b6c1fbf1129d04e3b6330faaeebe24d077dd21d3ae43086bea407e",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main272_Trim4.mp4",
+        "label": 1,
+        "sha256": "c748fb4db4cad58ee1f61b806164506bc601c377337cab38a528bb6c259a15a9",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (4).mp4",
+        "label": 1,
+        "sha256": "9bf4e4262339196556c8aedaf8f8f9b6180d66e775e7d3e9ff475b4319e5dee2",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main362_Trim5.mp4",
+        "label": 1,
+        "sha256": "5b225b20e8271b9c3edb0b1c365f8fae97513ce4a864bb0e528869513d35d13e",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (78).mp4",
+        "label": 1,
+        "sha256": "eff9894b799db3fddf9f4ec9985a67452fc4bb2583f64a6a8b6c423542415624",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main109_Trim2.mp4",
+        "label": 1,
+        "sha256": "97785144631d2b94329d1981c0693903a663191946d376bf92003b164d31c773",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main200_Trim5.mp4",
+        "label": 1,
+        "sha256": "43f78a5b8be0da044da7f9a4dc9492aeb191bdb43c1927334cdb7d6896a5b646",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main84_Trim1.mp4",
+        "label": 1,
+        "sha256": "e29fb6db7a7926b0eb277e4edc060c62930b709f1652bff519c8304383ce5271",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (52).mp4",
+        "label": 1,
+        "sha256": "9d71272be5118ea689f2059859cd1f2ba47c3dca8d951d2696a04b31f14a0d3b",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main323_Trim5.mp4",
+        "label": 1,
+        "sha256": "33f2f2cbe7ae521980e9fc81450429fd5be91d4a3e4962c87a63a5c354523c68",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main283_Trim5.mp4",
+        "label": 1,
+        "sha256": "a0d79762c4878149bba03a342d902ab4c5094539868bc692e3deb926193e5873",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main256_Trim1.mp4",
+        "label": 1,
+        "sha256": "4be5e849f44daa3733c4b79752849c20362aeee3bcb958ace90cdd44d0e63dc1",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main117_Trim2.mp4",
+        "label": 1,
+        "sha256": "dd1f41ed48c41e96d381d0983a949023bbba7e26acfe5f0945a4fb9edad9a46a",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (47).mp4",
+        "label": 1,
+        "sha256": "d2ed058b9ce5a0925b7206a0bd05b3b7bb1eabd135c5995018285157b23a14fd",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main296_Trim12.mp4",
+        "label": 1,
+        "sha256": "fad23eb19c865ec7f62d58fcdce4809e5385138d262974387f682c22cbdd525d",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main106_Trim1.mp4",
+        "label": 1,
+        "sha256": "c6466b6a5173c8606456053ae1f61def35029c953f16c9cc9e01d72b039bf16d",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (54).mp4",
+        "label": 1,
+        "sha256": "bcd90fcdc3006044c24ceec7d94e97b2e77c8f7ba34da466ca8915e88c2873aa",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main133_Trim2.mp4",
+        "label": 1,
+        "sha256": "c08dc174d11675ed250cdeeba9c91a1bf69920c967f301620ed3cc66a6046175",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main284_Trim1.mp4",
+        "label": 1,
+        "sha256": "5a52b8e79cb10506b17e9379bcece6143f9c146e1f3eabd24280102555ea3317",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main89_Trim2.mp4",
+        "label": 1,
+        "sha256": "a5619fb80476b4ab11d1989479f40715192116b7e93d66dc8146525b7d1408bd",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main136_Trim1.mp4",
+        "label": 1,
+        "sha256": "fac776270ad7c72b039797b468a75c9f7e6ef0ea5e959c8696850837d0f6fe3c",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main284_Trim4.mp4",
+        "label": 1,
+        "sha256": "e86511db1c7bf09824c228008b448a78df5ae953c7ef0b559e585ae00bed94c8",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main291_Trim1.mp4",
+        "label": 1,
+        "sha256": "e26372da5fe7dddb44debe9d840c504423c4ab62dd15d3529bcdd2a5e668190d",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main311_Trim1.mp4",
+        "label": 1,
+        "sha256": "c4b1b5f0f96b5c56a98accf56bec8ddf78ae3fb91d9892d2805fa7599f2424d6",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main188_Trim4.mp4",
+        "label": 1,
+        "sha256": "3699c9ab4dab72c8877d2e6613617c116901eaa5bfe7f03a35a384692f651d2b",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main345_Trim2.mp4",
+        "label": 1,
+        "sha256": "ed6910607570b6177b081495c757131551e5a5c8f7a63312cc0a146573f0d626",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main169_Trim3.mp4",
+        "label": 1,
+        "sha256": "4770b485d14cf7c5be4ffdb380c379fabcfe84c14e704f3c0f777c3b339e2571",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main323_Trim2.mp4",
+        "label": 1,
+        "sha256": "1d979c32a55ee13e12426c06022318174da0b4dc1747bda0bb0f1805ca64cc5c",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main120_Trim1.mp4",
+        "label": 1,
+        "sha256": "3df4bebebe78ea1b91b5134c86737f0546d50b05c56476a2a10a95855a54e898",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main305_Trim3.mp4",
+        "label": 1,
+        "sha256": "dfddc34a7a113607e5a3ccc4854ca4b1a2a00619b81381fa6b308a1dbdcf1b1d",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main204_Trim4.mp4",
+        "label": 1,
+        "sha256": "030f0daebf117dd12fa2f302d11a3ee6456cbd5ceb5809f7914870f6afa78496",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/Shoplifting (70).mp4",
+        "label": 1,
+        "sha256": "85bbc2fd239486b5327711ebec0af4c066fcd121a6a314a583e38491e602aaca",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main375_Trim2.mp4",
+        "label": 1,
+        "sha256": "b0ecea60e5c19b14d7cb8a65b36c8667deccc42d3911dfb47258cd401a6409e6",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main197_Trim8.mp4",
+        "label": 1,
+        "sha256": "76dbff2ef746d0981b7c642ff00865a39990d22f5f77fbcee6311263035e0378",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main269_Trim1.mp4",
+        "label": 1,
+        "sha256": "7ba6e9490861b962d63c91643f8fe4854f6743b74289857e15fd024043c2a039",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main296_Trim4.mp4",
+        "label": 1,
+        "sha256": "b1b258edada80692068e4cf61ab882a63af2315d2835d4d628e4bb1ac5ec07a9",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main198_Trim2.mp4",
+        "label": 1,
+        "sha256": "0564a7a91cb90e9a91df0288e4139ae809cdd10e9031ec653abaf97616f76570",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main286_Trim3.mp4",
+        "label": 1,
+        "sha256": "89145add55898c3f18e392f66b0bfa4bbe8977d4d39152977248bb9db94e4062",
+        "split": "train"
+    },
+    {
+        "path": "dataset/shoplifting/main222_Trim2.mp4",
+        "label": 1,
+        "sha256": "e3d1828ea26ea9e8334c594629a601b4412af1726a9cd53c0e0a7cbe118fbcee",
+        "split": "train"
+    }
+]

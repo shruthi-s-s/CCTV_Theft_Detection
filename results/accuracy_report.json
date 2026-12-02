@@ -1,0 +1,125 @@
+{
+    "evaluation_type": "held_out_video_level",
+    "evaluation_complete": true,
+    "dataset": {
+        "total_eligible_videos": 300,
+        "training_videos": 200,
+        "validation_videos": 50,
+        "test_videos": 50,
+        "processed_test_videos": 50,
+        "failed_test_videos": 0,
+        "normal_test_videos": 25,
+        "shoplifting_test_videos": 25
+    },
+    "metrics": {
+        "accuracy_percent": 56.0,
+        "precision_percent": 56.52,
+        "recall_percent": 52.0,
+        "f1_percent": 54.17,
+        "f2_percent": 52.85,
+        "specificity_percent": 60.0,
+        "false_positive_rate_percent": 40.0,
+        "false_negative_rate_percent": 48.0
+    },
+    "confusion_matrix": {
+        "true_positive": 13,
+        "true_negative": 15,
+        "false_positive": 10,
+        "false_negative": 12
+    },
+    "performance": {
+        "total_frames": 6581,
+        "classified_frames": 5447,
+        "classified_frame_percent": 82.77,
+        "average_latency_ms": 82.23,
+        "median_latency_ms": 61.83,
+        "p95_latency_ms": 79.45,
+        "p99_latency_ms": 91.26,
+        "maximum_latency_ms": 125768.0,
+        "sub_second_percent": 99.98,
+        "processing_fps": 12.16,
+        "processing_time_seconds": 541.2,
+        "source_video_seconds": 219.37,
+        "false_alerts_per_normal_minute": 8.333,
+        "all_videos_real_time_throughput": false,
+        "frame_skipping": false,
+        "providers": {
+            "pose": [
+                "CPUExecutionProvider"
+            ],
+            "features": [
+                "CPUExecutionProvider"
+            ],
+            "classifier": [
+                "CPUExecutionProvider"
+            ]
+        },
+        "video_rendering_included": false,
+        "live_camera_latency_verified": false
+    },
+    "targets": {
+        "accuracy_target_met": false,
+        "precision_target_met": false,
+        "recall_target_met": false,
+        "f1_target_met": false,
+        "all_processed_frames_sub_second": false
+    },
+    "false_negative_videos": [
+        "dataset/shoplifting/main368_Trim2.mp4",
+        "dataset/shoplifting/main336_Trim5.mp4",
+        "dataset/shoplifting/Shoplifting (82).mp4",
+        "dataset/shoplifting/main249_Trim1.mp4",
+        "dataset/shoplifting/main340_Trim6.mp4",
+        "dataset/shoplifting/main187_Trim2.mp4",
+        "dataset/shoplifting/main202_Trim4.mp4",
+        "dataset/shoplifting/main113_Trim3.mp4",
+        "dataset/shoplifting/main320_Trim1.mp4",
+        "dataset/shoplifting/main255_Trim1.mp4",
+        "dataset/shoplifting/main101_Trim1.mp4",
+        "dataset/shoplifting/main196_Trim8.mp4"
+    ],
+    "false_positive_videos": [
+        "dataset/normal/main217_Trim2.mp4",
+        "dataset/normal/main279_Trim3.mp4",
+        "dataset/normal/main193_Trim1.mp4",
+        "dataset/normal/main214_Trim3.mp4",
+        "dataset/normal/main262_Trim1.mp4",
+        "dataset/normal/main231_Trim1.mp4",
+        "dataset/normal/main196_Trim7.mp4",
+        "dataset/normal/main211_Trim3.mp4",
+        "dataset/normal/main238_Trim2.mp4",
+        "dataset/normal/main184_Trim10.mp4"
+    ],
+    "videos_without_classification": [],
+    "settings": {
+        "alert_threshold": 0.7,
+        "normal_threshold": 0.4,
+        "confirm_frames": 6,
+        "clear_frames": 5,
+        "model_hashes": {
+            "pose": "ad945c7cdebe8dfd66b863a7d661dc9ec8e6013644138a4870bd9c1699bc5b1e",
+            "features": "62f350af955c85c405a48a6bef256727c512e8a206e63448efde4b9010f355d2",
+            "classifier": "473850fd17f5229dce5a4515c27aa5d3063669fe625af009c1e7fbb58c5507f9"
+        },
+        "manifest_hash": "3c11274ab2c40bc2857c4db6fa9ac22828856dcd84d866e468b21585aebf4e03",
+        "calibrated_on": "validation",
+        "specificity_floor_met": true
+    },
+    "model_hashes": {
+        "pose": "ad945c7cdebe8dfd66b863a7d661dc9ec8e6013644138a4870bd9c1699bc5b1e",
+        "features": "62f350af955c85c405a48a6bef256727c512e8a206e63448efde4b9010f355d2",
+        "classifier": "473850fd17f5229dce5a4515c27aa5d3063669fe625af009c1e7fbb58c5507f9"
+    },
+    "limitations": [
+        "Metrics are video-level, not event-level.",
+        "Any alert in a positive video counts as positive.",
+        "Correct event timing and person identity are not verified.",
+        "Exact duplicates are excluded.",
+        "Related recordings and near duplicates may remain.",
+        "Dataset labels are not independently audited.",
+        "Previously evaluated test videos remain reserved.",
+        "No-classification videos count as no-alert predictions.",
+        "Latency excludes rendering and video encoding.",
+        "Live CCTV latency is not verified."
+    ]
+}
